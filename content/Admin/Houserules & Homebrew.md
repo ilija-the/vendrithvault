@@ -52,7 +52,7 @@ These are Houserules that are active in multiple, if not all, campaigns.
 - **Crafting Lores.** Potentially more of a clarification than a homebrew. So long as you meet the prerequisites in Crafting to Craft an item otherwise, you can use a Lore like "Glassmaking" to craft said item, gaining a reduction in the DC for it. Lores like "Blacksmithing," "Alchemy," "Magical Crafting," "Clockwork" are so broad and broadly useful it can only ever give a -2 DC. Specific Crafting Lores like the rest found in [Specialty Crafting](https://2e.aonprd.com/Feats.aspx?ID=5216) and similar are specific and niche enough they can give the full -5 DC. If only a component of the item being crafted makes use of the specific lore, the GM may give you half the DC reduction (5->2, 2->1).
 > This allows you to specialise your Crafter a bit more. Also stacks neatly with the Specialty Crafting feat itself.
 - **Hunlords and House Spirits.**
-- **Mooks.** Weaker creatures that need to fight in numbers to matter, usually alongside a stronger leader. Have only 2 actions.
+- **Mooks.** Weaker creatures that are easily dispatchable, but often come in a multiple of 4 compared to their normal counterparts.
 - **Mook Nexuses.** Spawns mooks over time.
 - **Boss Monsters with multiple turns.** 
 - **Resonance.** 
