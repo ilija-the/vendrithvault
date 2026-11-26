@@ -1,7 +1,7 @@
 ---
 tags:
   - parties
-  - campaigns/landcrab-plot
+  - campaigns
 aliases:
   - Newcomers
   - The Newcomers
@@ -27,8 +27,8 @@ After these events Ashur pushed for government reform and settled down making a 
 The campaign has been divided into 5 act, based on the koshentenko method but with an exploratory step added at the beginning - so the 5 acts represent:
 - (1) Exploration - we try to find out what the party and Friedport are like, and what the campaign will be about. A party member dies, setting the stakes.
 - (2) Concept - a concept, a hook, appears. The party looks for a way to bring their party member back. A mysterious killer is introduced, as well as murder mystery and conspiracy themes and mechanics.
-- (3) Advance - the concept is taken farther and intensified, the stakes rise, starting with the attempt by the leader of the Blackout Crusaders trying to put a party member behind bars at a trial, the 'death' of a party member, and ending with the Crusaders being destroyed and the killer and ultimate mastermind being revealed being revealed.
-- (4) Twist - new party members are introduced, and a magical side of things is added to the conspiracy the party has been uncovering with the Vestitur Relics and leylines. 
+- (3) Advance - the concept is taken farther and intensified, the stakes rise, starting with the attempt by the leader of the Blackout Crusaders trying to put a party member behind bars at a trial, the 'death' of another party member, and ending with the Crusaders being destroyed and the killer and ultimate mastermind being revealed.
+- (4) Twist - new party members are introduced, and a magical side is added to the conspiracy the party has been uncovering with the Vestitur Relics and leylines. 
 - (5) Resolution - everything built up before comes to the front, and to a close.
 
 The campaign took on a murder mystery and detective-work theme for a large part of it. In order to understand the tapestry of how everything connected, a number of related but distinct cases were given separately coloured threads to be represented with. These were discovered by Bande Aparte and his "mind palace"-like moments interacting with the Daydreaming Truth:
@@ -36,7 +36,7 @@ The campaign took on a murder mystery and detective-work theme for a large part 
 - Wet Blue Thread - Overgrown animals, the depths of the ocean and the Ocean King.
 - Sickly Green Thread - The warriors with hatred in their hearts, the Blackout Crusaders.
 - Shimmering Golden Thread - Long disappeared relics of invaluable power, Vestitur Relics.
-- Holy White Thread - A holy connection, Haven and Amelie's part.
+- Holy White Thread - A holy and innocent connection, Haven and Amelie's part.
 - Patched-up Gray Thread - The Stitcher, the golems.
 - Nondescript Black Thread - The Master, the killer, the man behind it all.
 
@@ -99,7 +99,7 @@ Sessions:
 - 31 — Triple Moon, Death Ray
 - 32 — Fly Broken Wings
 
-### Haven at Last
+### Safe Haven
 As the days since Ashur Holdok was last alive drag on, the party finally find the last puzzle piece to bring him back and gain some answers and refuge - that of Haven.
 
 Sessions:
@@ -128,7 +128,7 @@ Sessions:
 - 44 — Call of the Masters
 
 ### Truth in Mahambanville
-Bande Aparte has gone missing, and the signs point to an investigation of his into Mahambanville. Infiltrating the manor of the eclectic Mayor O' Captain, the party is locked into a trap of their quarry as the enormous basement-archive they find themselves in is sealed and yet slowly filling with ocean water. Pulling every clue they can together, the party unravels almost every thread of the various cases remaining, including solving that of Bande Aparte's untimely death, and the ultimate identity of the killer at large. 
+Bande Aparte has gone missing, and the signs point to an investigation of his into Mahambanville. Infiltrating the manor of the eclectic Mayor O' Captain, the party is locked into a trap of their quarry as the enormous basement-archive they find themselves in is sealed and filling with ocean water. Pulling every clue they can together, the party unravels almost every thread of the various cases remaining, including solving that of Bande Aparte's untimely death, and the ultimate identity of the killer at large. 
 
 Sessions:
 - 45 — Bande Aparte
@@ -214,4 +214,4 @@ Ideas:
 - Alternate finale, fighting to liberate the city under the grasp of a Scurvymaster who succeeded in activating the ley-lines
 - Friedport Time Travel: Noncanon oneshot where Magnus and Ashur make a time machine and explore the early days of Friedport.
 - InvestiGator Investigations: Bande Aparte and Gator Grippli take on one last case in the city of Friedport before they part ways.
-- Roslyn and crew pirate adventures
+- Roslyn and crew lesbian pirate adventure.

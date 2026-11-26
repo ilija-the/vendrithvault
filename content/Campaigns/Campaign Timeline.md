@@ -69,15 +69,15 @@
 >1231 ADc
 >[[Treyl D'Jzari]] born.
 > 
-> 123X ADc
-> The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart. 
+>123X ADc
+>The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart. 
 >
 >1232 ADc
->[[Nduwa]] born.
+>[[Nduwa]] born, in Nagonkor.
 >
 >1233 ADc
 >[[Punk Weight]] born.
->[[Saint Karvi Massiri|Karvi Massiri]] born.
+>[[Saint Karvi Massiri|Karvi Massiri]] born, outside of Singsong.
 >
 >123X ADc
 >The Adventurer Crisis is concluded. The Sanitorium appeases adventurers, mercenaries and secret societies for the time being.
@@ -100,17 +100,17 @@
 >Karvi's grandfather, a beloved Knight of the Round, dies.
 > %%
 >1245 ADc
->[[Gator Grippli]] (and possibly [[Schnappi]]) born.
+>[[Gator Grippli]] (and possibly [[Schnappi]]) born in Veducia.
 >
 >1246 ADc
->[[Valeira]] born.
+>[[Valeira]] born in Philosophia.
 > 
 >1248 ADc
 >[[Kholek]] born.
->[[Roslyn Chatkur]] born.
+>[[Roslyn Chatkur]] born, in Singsong.
 >
 >124X ADc
->[[Unamed TNT Game]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulli]] (23), and [[Seppo Ilmaren]] (unknown).
+>[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulli]] (23), and [[Seppo Ilmaren]] (unknown).
 >
 >124X/125X ADc
 >The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.
@@ -133,7 +133,7 @@
 >
 >1250 ADc
 >[[Cardinal Rackawn]] born.
->[[Ergruff Ward]] born, found and taken in by [[Chatwood]].
+>[[Ergruff Ward]] born, in Vilhun, found and taken in by [[Chatwood]].
 >[[Kai]] born.
 > 
 >1251 ADc
@@ -143,7 +143,7 @@
 >[[Jed]] is surprise-invaded by Crusaders. They captured large parts, but failed to capture the capital of Jedaia. Control of the island is now split.
 > 
 >1252 ADc
->[[Ashur Holdok]] born.
+>[[Ashur Holdok]] born, in Galae.
 >[[Monlan Qiproth]] born.
 >==[[Campaigns#Galaen Wilds|Galaen Wilds]] campaign?==
 >Bande Aparte leads and wins a siege in the [[March of the Corpse Flowers]].
@@ -152,7 +152,7 @@
 >[[Pike]] born.
 >
 >1255 ADc
->[[Sheppie]] born.
+>[[Sheppie]] hatched, in Galae.
 >Bande Aparte is almost killed after investigating [[General Architrave|Architrave]], disappears.
 >
 >1257 ADc
@@ -161,7 +161,7 @@
 >Bande Aparte's temporary comrade [[Goldsheen]] is killed for it, he flees alive.
 > 
 >1258 ADc
->[[Boney]] born.
+>[[Boney]] born, in Galae.
 >
 >125X ADc
 >The Sanitorium formally allows the cultivation of Saints, provided they are not intrinsically linked to Titans, as covertly promised to adventurers during the adventurer crisis.
