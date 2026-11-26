@@ -32,6 +32,6 @@ NPCs include but are not limited to:
 - Sheyo the Straight-Shooter
 - Viceroy-Inspector Kama Lille
 - The Master-in-Waiting of the de Fosters
-- Teach of the Silver Pipes (Thieves' Guild), replacing Baker's Dozen
+- Teach of the Silver Pipes (Thieves' Guild), replacing Baker's Dozen running the bar Thirteen's Rest.
 - [[Butch Veracidy]]
 - [[Bull]], the bounty hunter outlaw
