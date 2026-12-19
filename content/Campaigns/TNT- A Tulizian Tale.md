@@ -52,7 +52,7 @@ Sessions:
 3. Two-Shot Shootout
 
 ### Farmstead of Fate
-The investigation in Tuliziah points to a farmstead on the outskirts of town, once supplying the brewery in town but now abandoned due to fears of its haunting. The party heads into it, armed and ready for a confrontation with Bull, and hoping 
+The investigation in Tuliziah points to a farmstead on the outskirts of town, once supplying the brewery in town but now abandoned due to fears of its haunting. Speaking to the young girl Zoushea's grandma Nainu, she explains that her children Ne and Nu have gone missing at that farmstead. The party heads into it, armed and ready for a confrontation with Bull, and hoping to find the lost Ne and Nu. What they find is a fiery trap clearly intended for somebody pursuing Bull's hostage. The party finally faces a pair of hell hounds and a haunted scarecrow, before saving Trett from being taken by a mysterious creature with sacks on their hands. 
 
 Sessions:
 1. Into the Mist
