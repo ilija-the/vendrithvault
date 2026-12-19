@@ -39,7 +39,7 @@ NPCs include but are not limited to:
 # Overview
 
 ### Start of a Tulizian Tale
-The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the stolen books and Mink's mentor. What they find is the husk of a corrupt town ran by the local thieves' guild, the Silver Pipes, though even their organisation is dying. What is blamed is a curse, which has caused many people, ranging from beggars to elites, to disappear in the night. The party recruits the aid of 
+The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the stolen books and Mink's mentor. What they find is the husk of a corrupt town ran by the local thieves' guild, the Silver Pipes, though even their organisation is dying. What is blamed is a curse, which has caused many people, ranging from beggars to elites, to disappear in the night. The party recruits the aid of Trett, a ysoki thief they spared. The party saves a girl, Zushea, from invading [[Scrit]] gremlins in one encounter. Mink Nimble ends up duelling Sheyo, a fellow gunslinger, whom wrongfully assumed the party was hunting for him.
 
 Sessions:
 1. Welcome to Tuliziah
@@ -47,7 +47,7 @@ Sessions:
 3. Two-Shot Shootout
 
 ### Farmstead of Fate
-
+The investigation in Tuliziah points to a forgotten farmstead
 
 Sessions:
 1. Into the Mist
