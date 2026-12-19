@@ -9,9 +9,9 @@ aliases:
   - TNT-ATT
 ---
 # Overview
-**Setting** [[Mogxa#Guardian Districts|Guardian Mogxa]], centred on the town of [[Tuliziah]], in 124X ADc.
+**Setting** [[Mogxa#Guardian Districts|Guardian Mogxa]], centred on [[Tuliziah]], in 124X ADc.
 **Players** Phase, Pit, Nutemmie, Potato
-**Time** 5-15 sessions, late 2026 and early 2027.
+**Time** 5-15 sessions, late 2026 to early 2027.
 
 Trønders & Tragons - A Tulizian Tale is an ongoing short campaign ran in person. It sees a small party of adventurers pursuing a stolen family treasure of books belonging to the [[House Cliffclaw]], aided by the allied [[House Dullis|Secret House of Dullis]]. The treasure was last seen with the infamous bounty hunter [[Bull]], who also has an abductee with him. 
 
@@ -19,17 +19,17 @@ Trønders & Tragons - A Tulizian Tale is an ongoing short campaign ran in person
 
 # Actors
 The party consists of:
-- [[Victory Cliffclaw]], a noble kobold commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
-- [[Lavender Dulli]], an amuraivarin (half-elven catfolk) with exemplar blood in their veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
+- [[Victory Cliffclaw]] (or Vic), a noble kobold commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
+- [[Lavender Dulli]] (or Lav), an amuraivarin (half-elven catfolk) with exemplar blood in their veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
 - [[Seppo Ilmaren]], the relatively new court mage employed by the Cliffclaws, who suffers from amnesia, as well as anxieties about her past.
 - [[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
 NPCs include but are not limited to:
-- Trett and co
-- Katishiya
+- Trett, the tragic thief ysoki
+- Katishiya, the orcen merchant
 - Sheyo the Straight-Shooter
 - Viceroy-Inspector Kama Lille
-- The Master-in-Waiting of the de Fosters
+- Master-in-Waiting Graz de Foster
 - Teach of the [[Silver Pipes]], replacing Baker's Dozen running the bar Thirteen's Rest.
 - [[Butch Veracidy]], the butcher turned guildmaster.
 - [[Bull]], the bounty hunter outlaw.
@@ -39,6 +39,7 @@ NPCs include but are not limited to:
 # Overview
 
 ### Start of a Tulizian Tale
+The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the 
 
 
 Sessions:
