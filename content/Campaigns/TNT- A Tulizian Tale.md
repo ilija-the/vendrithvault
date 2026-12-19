@@ -37,8 +37,13 @@ NPCs include but are not limited to:
 - Kav, the scavenging kobold.
 - Racket, the Rakker Gremlin.
 %%
+- The mysterious slime.
 - The mage student and his lover, victims of Gounleish' destruction.
 - The Manor Lord.
+- Sanitationist Neu and his knight Mar.
+- Knight Massiri.
+- The Orcen Academic.
+- The Vengeful Spirit, possibly the lost de Foster.
 %%
 
 # Overview
