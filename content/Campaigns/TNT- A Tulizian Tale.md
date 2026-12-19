@@ -42,7 +42,6 @@ NPCs include but are not limited to:
 %%
 
 # Overview
-
 ### Start of a Tulizian Tale
 The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the stolen books and Mink's mentor. What they find is the husk of a corrupt town ran by the local thieves' guild, the Silver Pipes, though even their organisation is dying. What is blamed is a curse, which has caused many people, ranging from beggars to elites, to disappear in the night. The party recruits the aid of Trett, a ysoki thief they spared. The party saves a girl, Zushea, from invading [[Scrit]] gremlins in one encounter - after which they are briefly interrogated by the Master-in-Waiting Graz Yougana de Foster. Mink Nimble ends up duelling Sheyo, a fellow gunslinger, whom wrongfully assumed the party was hunting for him.
 
@@ -59,24 +58,21 @@ Sessions:
 2. Fated Encounter
 
 ### Ruin to Ruin
-The part travels towards the ruins of Gounleish, a city totally destroyed in the [[False Rebellion]], knowing they're hot on the tail of Bull and his hostage. Knowing the anniversary of the rebellion is coming up in mere days, the party hastens their search for Mink's mentor. In the ruins they find and ally with Kav, the scavenger kobold, and learn of a 
-
+The part travels towards the ruins of Gounleish, a city totally destroyed in the [[False Rebellion]], knowing they're hot on the tail of Bull and his hostage. Knowing the anniversary of the rebellion is coming up in mere days, the party hastens their search for Mink's mentor. In the ruins they find and ally with Kav, the scavenger kobold, and learn of a fireworks-making gremlin called Racket working with Bull. The party also discovers a hidden catacomb of the Immortal Memory, and pieces of a sentient, learning slime. Managing to catch and pressure a Scrit scavenging the city for books on the orders of Racket, the party attempts to lure him out before the final confrontation.
 
 Sessions:
 6. Onwards to Ruin
 7. Smell of a Trap
 8. Horns of a Bull
 
-
 ### Forbidden Knowledge
-
+Has yet to happen!
 
 Sessions:
 TBD!
 
 ### Haunted by the Past
-
-
+Has yet to happen!
 
 Sessions: 
 TBD!
