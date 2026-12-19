@@ -39,8 +39,7 @@ NPCs include but are not limited to:
 # Overview
 
 ### Start of a Tulizian Tale
-The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the 
-
+The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the stolen books and Mink's mentor. What they find is the husk of a corrupt town ran by the local thieves' guild, the Silver Pipes, though even their organisation is dying. What is blamed is a curse, which has caused many people, ranging from beggars to elites, to disappear in the night. The party recruits the aid of 
 
 Sessions:
 1. Welcome to Tuliziah
