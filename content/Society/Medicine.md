@@ -7,7 +7,7 @@ Medicine and treatment encompasses a wide variety of methods and traditions for 
 
 Medicinal treatment revolves around the humours of the body, of which there are three main ones and one occult one.
 
-> Often forgotten is that modern Mogxans build on an ancient [[Canath|Canathi]] tradition of medicine. I
+> Often forgotten is that modern Mogxans are building on an ancient [[Canath|Canathi]] tradition of medicine, which first identified the humours (to them called "dosa"). The Canathi also link the humours to the constitutive elements of earth, fire, water, and sometimes air.
 
 Some medicinal schools follow a more [[Nature]]-oriented methodology, claiming that what's natural is usually best for people. Some parts of medicine have evolved alongside [[Society/Warfare]] for purposes of humanitarian aid or battle-readiness. 
 
