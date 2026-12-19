@@ -20,7 +20,7 @@ A Tulizian Tale is an ongoing short campaign ran in person. It sees a small part
 # Actors
 The party consists of:
 - [[Victory Cliffclaw]] (or Vic), a noble kobold commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
-- [[Lavender Dulli]] (or Lav), an amuraivarin (half-elven catfolk) with exemplar blood in their veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
+- [[Lavender Dullis]] (or Lav), an amuraivarin (half-elven catfolk) with exemplar blood in their veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
 - [[Seppo Ilmaren]], the relatively new court mage employed by the Cliffclaws, who suffers from amnesia, as well as anxieties about her past.
 - [[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
