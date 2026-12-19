@@ -2,10 +2,10 @@
 tags:
   - ancestries/kobold
   - places/mogxa
+  - classes/commander
 pronouns: He/Him
 Birth:
 Status:
-Fate:
 player: Nutemmie
 weight:
 height:
