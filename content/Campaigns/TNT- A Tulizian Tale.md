@@ -29,17 +29,21 @@ NPCs include but are not limited to:
 - Katishiya, the orcen merchant
 - Sheyo the Straight-Shooter
 - Viceroy-Inspector Kama Lille
-- Master-in-Waiting Graz de Foster
+- Master-in-Waiting Graz Yougana of house de Foster
 - Teach of the [[Silver Pipes]], replacing Baker's Dozen running the bar Thirteen's Rest.
 - [[Butch Veracidy]], the butcher turned guildmaster.
 - [[Bull]], the bounty hunter outlaw.
+- Melody and Lyra, a priestess and priestess-in-training of the [[Immortal Memory]].
 - Kav, the scavenging kobold.
 - Racket, the Rakker Gremlin.
+%%
+- The mage student and his lover, victims of Gounleish' destruction.
+%%
 
 # Overview
 
 ### Start of a Tulizian Tale
-The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the stolen books and Mink's mentor. What they find is the husk of a corrupt town ran by the local thieves' guild, the Silver Pipes, though even their organisation is dying. What is blamed is a curse, which has caused many people, ranging from beggars to elites, to disappear in the night. The party recruits the aid of Trett, a ysoki thief they spared. The party saves a girl, Zushea, from invading [[Scrit]] gremlins in one encounter. Mink Nimble ends up duelling Sheyo, a fellow gunslinger, whom wrongfully assumed the party was hunting for him.
+The campaign starts with the party on the tail of Bull, the Bounty Hunter thought to possess both the stolen books and Mink's mentor. What they find is the husk of a corrupt town ran by the local thieves' guild, the Silver Pipes, though even their organisation is dying. What is blamed is a curse, which has caused many people, ranging from beggars to elites, to disappear in the night. The party recruits the aid of Trett, a ysoki thief they spared. The party saves a girl, Zushea, from invading [[Scrit]] gremlins in one encounter - after which they are briefly interrogated by the Master-in-Waiting Graz Yougana de Foster. Mink Nimble ends up duelling Sheyo, a fellow gunslinger, whom wrongfully assumed the party was hunting for him.
 
 Sessions:
 1. Welcome to Tuliziah
@@ -47,7 +51,7 @@ Sessions:
 3. Two-Shot Shootout
 
 ### Farmstead of Fate
-The investigation in Tuliziah points to a forgotten farmstead
+The investigation in Tuliziah points to a farmstead on the outskirts of town, once supplying the brewery in town but now abandoned due to fears of its haunting. 
 
 Sessions:
 1. Into the Mist
