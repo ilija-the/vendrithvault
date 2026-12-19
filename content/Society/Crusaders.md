@@ -20,13 +20,11 @@ The Crusaders have a shared goal, but consist of many radically different factio
 The Crusaders are often talked about in terms of 4 factions, in reality all inter-twined:
 
 - **The Banners.** Believe in redemption through action, including martyrdom and vigilantism.
-- **The Monastery.** Believe in the prophecy, and maintaining moral superiority to their opponents.
+- **The Monastery.** Believe in the prophecy, and maintaining moral superiority to their opponents. Headed by the [[Iron Lotus]], and represented by the [[Warden of Home Base]] whom negotiates between the factions on her behalf.
 - **The Castles.** Believe in security, focusing on defending their way of life through careful strategy.
 - **The Sects.** Believe in secret teachings in the New Creed that will resolve everything. The smallest faction by far, but has influential connections.
 
-The term [[Crusader Arm]]
-
-The most important faction is the [[Crusader Armies]] located around [[Canath]] and parts of [[Galae]]. The different Crusader Armies have different names, coats of arms and leaders. Recently, the armies all at least symbolically pledge allegiance to the Iron Lotus. While these armies don't directly control territory, they set up camp around the various realms and demand food, supplies and sometimes - conscripts. While few have rejected the armies' demands outright, this has caused tension and has seen small scale conflict and sabotage occur (see [[Camp Conflict]]).
+The term [[Crusader Armies]] refers to a number of large hosts of Crusaders around [[Canath]] and [[Galae]]. There's a balance of control between the Castles, Banners and Monastery over the armies. The different Crusader Armies have different names, coats of arms and leaders. Recently, the armies all at least symbolically pledge allegiance to the Iron Lotus. While these armies don't directly control territory, they set up camp around the various realms and demand food, supplies and sometimes - conscripts. While few have rejected the armies' demands outright, this has caused tension and has seen small scale conflict and sabotage occur (see [[Camp Conflict]]).
 
 A smaller but equally important side of the Crusaders are the [[Crusader Sects|Sects]], which take the form of secret societies and secret villages around various parts of the world. These are responsible for work such as theological study of the [[New Creed]], magical experiments, maintaining diplomatic and espionage networks, and formulating plans to advance the war. 
 
