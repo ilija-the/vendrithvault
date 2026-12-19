@@ -15,8 +15,6 @@ Humoral medicine revolves around the humours of the body, of which there are thr
 
 > Often forgotten is that modern Mogxans are building on an ancient [[Canath|Canathi]] tradition of medicine, which first identified the humours (to them called "dosa"). The Canathi also link the humours to the constitutive elements of earth, fire and water (and sometimes air). They have also been connected to old [[Calendar of Vendrith|Calendars]] recognising only 3 seasons, connecting each with increases in one humour over the others.
 
-
-
 The school of [[Necromancer]] is taboo over most of the world, but can be considered its own form of medicine.
 
 ### Spiritual Health
