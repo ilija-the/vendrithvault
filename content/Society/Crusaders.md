@@ -30,13 +30,13 @@ A smaller but equally important side of the Crusaders are the [[Crusader Sects|S
 
 Some Crusaders around coastlines and islands partake in decentralised [[Banditry]]. While various decrees allow Crusaders free reign to pirate Sanitorium ships, these pirates don't necessarily discriminate as they are supposed to. The [[Firearms]] that this new pirate threat wields has become an infamous symbol of their kind. There are rumours of a few crusader pirates gaining access to the rare [[Flying Ships]] of Canath.
 
-Other very infamous Crusaders are the [[Desecrators]] of the [[Horiza]]. Disorganised and poorly equipped (as they struggle to smuggle goods to the continent), these crusaders often act more like bandits than holy warriors. Some have even accused them of using [[Necromancer|necromancy]], which is a strict taboo amongst most Crusaders. These Crusaders are said to hunt for the fabled [[Continental Army]].
+Other very infamous Crusaders are the [[Desecrators]] of the [[Horiza]]. Disorganised and poorly equipped (as they struggle to smuggle goods to the continent), these crusaders often act more like bandits than holy warriors. Some have even accused them of using [[Necromancer|necromancy]], which is a strict taboo amongst Crusaders. These Crusaders are said to hunt for the fabled [[Continental Army]].
 
 ![[DesecratorCrusader.png]]
 *A desecrator crusader, in their makeshift cloth armour. Note their covered faces.* 
 
-Also in the new world were the [[Blackout Crusaders]], the invention of [[General Architrave]]. They were a small but well-organised faction of crusaders that infiltrated the ranks of [[Friedport]] in preparation of a plan to seize the city, but were uncovered, located and destroyed.
+Also in the new world were the [[Blackout Crusaders]], the brainchild of [[General Architrave]]. They were a small but well-organised faction of crusaders that infiltrated the ranks of [[Friedport]] in preparation of a plan to seize the city, but were uncovered, located and destroyed.
 
-Some Crusaders symbolise their humility and gentleness by avoiding covering up their feet, often wearing traditional leather sandals even in suboptimal climates for it.
+Some Crusaders symbolise their humility and gentleness by avoiding covering up their feet, often wearing traditional leather sandals even in climates it would be suboptimal.
 
 > For more about crusaders, see #society/crusaders , #places/canath and #places/galae 
