@@ -17,12 +17,10 @@ Humoral medicine revolves around the humours of the body, of which there are thr
 
 The school of [[Necromancer]] is taboo over most of the world, but can be considered its own form of medicine.
 
-### Spiritual Health
+%%
+Spiritual health is also considered tied to the health of one's body. Emperors of Mogxa have long practiced various forms of meditation, lifestyles and alchemical medication in order to extend their lifespans.
 
-### Midwifery
+Midwifery is a practical medical practice with older roots than even humour healing. In a number of corners of the world there are longstanding Midwife Guilds, or they form a pillar as or within a religious community. 
 
-### Flame Healing
-
-### Humours
-
-### Surgery
+Surgery is
+%%
