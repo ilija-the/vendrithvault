@@ -30,6 +30,10 @@ A set of symbolic agents of the Sultanate of Vilhun are sent to the unstable and
 
 > 🎵 [Theme of Impending War](https://youtu.be/pzqtLZ23S5Q)
 
+#### [[TNT- A Tulizian Tale|TNT: A Tulizian Tale]]
+#campaigns/tnt-att 
+**Setting:** [[Tuliziah]], around 124X ADc.
+
 ---
 
 ### Finished Campaigns

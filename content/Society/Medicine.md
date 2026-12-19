@@ -22,5 +22,5 @@ Spiritual health is also considered tied to the health of one's body. Emperors o
 
 Midwifery is a practical medical practice with older roots than even humour healing. In a number of corners of the world there are longstanding Midwife Guilds, or they form a pillar as or within a religious community. 
 
-Surgery is
+Surgery is a practical application of medical theory which can be done to try to cure conditions or save someone's life on the battlefield.
 %%
