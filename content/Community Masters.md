@@ -1,0 +1,2 @@
+
+Most settlements of [[Mogxa]] have an authority figure titled its Master, whom manages local affairs without the need for much outside intervention. They're meant to be wise and just, and are often tied to institutions like [[Societies of Mogxa|Mogxan Societies]], philosophical traditions or even fighting dojos. They command the community Militia, which are often more colloquially known as its guard. 
