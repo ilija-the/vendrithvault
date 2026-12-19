@@ -5,10 +5,8 @@ tags:
 aliases:
   - Tulizian Tale
   - A Tulizian Tale
-  - TNTTT
-  - TT
   - ATT
-  - TN3T
+  - TNT-ATT
 ---
 # Overview
 **Setting** [[Mogxa#Guardian Districts|Guardian Mogxa]], centred on the town of [[Tuliziah]], in 124X ADc.
@@ -35,3 +33,10 @@ NPCs include but are not limited to:
 - Teach of the Silver Pipes (Thieves' Guild), replacing Baker's Dozen running the bar Thirteen's Rest.
 - [[Butch Veracidy]]
 - [[Bull]], the bounty hunter outlaw
+
+# Overview
+
+### Start of a Tulizian Tale
+
+
+### Farmstead of F
