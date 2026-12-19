@@ -13,7 +13,7 @@ Law can be broken down into three main sources:
 
 Courts and judges usually have an obligation to a combination of these forms of law.
 
-> Even in the Sanitorium, where the worship of Titans and organisation of churches around such deific figures has generally been outlawed, Spiritual Law lives on. It does so mainly through the [[Societies of Mogxa|Mogxan Societies]], as well as existing as a chief consideration and responsibility of the [[Philosophers of the Round]].
+Even in the Sanitorium, where the worship of Titans and organisation of churches around such deific figures has generally been outlawed, Spiritual Law lives on. It does so mainly through the [[Societies of Mogxa|Mogxan Societies]], as well as existing as a chief consideration and responsibility of the [[Philosophers of the Round]]. Natural Law can also be found in their most extreme form in the [[People's Tribunals]].
 
 A particularly revered form of Imperial Law is the **Idurian Law** established under [[Resting Crown|God-King Idur]]'s reign. Under his relatively short reign, the unification of a [[Canath]]-[[Mogxa|Mogxan]] realm and passing of a large legal code has resulted in there being an important shared framework across the various realms left behind. A number of realms outside of Idur's reign have also adopted parts of the Idurian Code. Merchants, mercenaries and travellers are in large part protected by and rely on the shared Idurian Law across the borders. While it can and has been overruled by newer laws and rulers, doing so risks harming one's reputation, as most would like to maintain a reputation as a worthy successor.
 
