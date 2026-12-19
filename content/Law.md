@@ -19,6 +19,10 @@ There are a number of legal systems around the world of Vendrith, regulating beh
 Law can be broken down into three main sources:
 - **Natural Law.** This type of law is thought to already exist in the way the world works, but is discovered through practice over centuries. It is often quite grassroots in nature, established by common folk's practice, which leaders often have no choice but to respect.
 - **Imperial Law.** This is law established from the top-down, usually only by powerful kings or emperors. These are usually far and few between, but can be immensely influential when they are passed, usually as a large codex or reform. Imperial Law is often a codification of principles or laws found elsewhere, though usually formed in such a way it forwards governance.
-- **Spiritual Law.** This law rarely has the authority to directly punish people, but is revered due to the impact it may have on a persons soul or social standing. Excommunication, for example, can ruin a person and essentially le
+- **Spiritual Law.** This law rarely has the authority to directly punish people, but is revered due to the impact it may have on a persons soul or social standing. Excommunication, for example, can effectively strip a person of their career and name, and lead to a form of soft exile.
 
 Even in the Sanitorium, where the worship of Titans and organisation of churches around such deific figures has generally been outlawed, Spiritual Law lives on. It does so mainly through the [[Societies of Mogxa|Mogxan Societies]], as well as existing as a chief consideration and responsibility of the [[Philosophers of the Round]].
+
+A particularly revered form of Imperial Law is the **Idurian Law** established under [[Resting Crown|God-King Idur]]'s reign. Under his relatively short reign, the unification of a [[Canath]]-[[Mogxa|Mogxan]] realm and passing of a large legal code has resulted in there being an important shared framework across the various realms left behind. Merchants, mercenaries and travellers are in large part protected by and rely on the shared Idurian Law a
+
+In addition to the three main forms of law, there is also the 
