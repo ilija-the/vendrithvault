@@ -38,6 +38,7 @@ NPCs include but are not limited to:
 - Racket, the Rakker Gremlin.
 %%
 - The mage student and his lover, victims of Gounleish' destruction.
+- The Manor Lord.
 %%
 
 # Overview
@@ -51,7 +52,7 @@ Sessions:
 3. Two-Shot Shootout
 
 ### Farmstead of Fate
-The investigation in Tuliziah points to a farmstead on the outskirts of town, once supplying the brewery in town but now abandoned due to fears of its haunting. 
+The investigation in Tuliziah points to a farmstead on the outskirts of town, once supplying the brewery in town but now abandoned due to fears of its haunting. The party heads into it, armed and ready for a confrontation with Bull, and hoping 
 
 Sessions:
 1. Into the Mist
