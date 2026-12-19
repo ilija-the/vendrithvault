@@ -13,7 +13,7 @@ aliases:
 **Players** Phase, Pit, Nutemmie, Potato
 **Time** 5-15 sessions, late 2026 to early 2027.
 
-Trønders & Tragons - A Tulizian Tale is an ongoing short campaign ran in person. It sees a small party of adventurers pursuing a stolen family treasure of books belonging to the [[House Cliffclaw]], aided by the allied [[House Dullis|Secret House of Dullis]]. The treasure was last seen with the infamous bounty hunter [[Bull]], who also has an abductee with him. 
+A Tulizian Tale is an ongoing short campaign ran in person. It sees a small party of adventurers pursuing a stolen family treasure of books belonging to the [[House Cliffclaw]], aided by the allied [[House Dullis|Secret House of Dullis]]. The treasure was last seen with the infamous bounty hunter [[Bull]], who also has an abductee with him. 
 
 > A Tulizian Tale further back in the timeline than any campaign before it, exploring a [[Sanitorium]] still reeling over the [[Adventurer Crisis]], and what may be considered its aftermath, the False Rebellion. It is about 50 years since the [[War Over Haeven]] concluded and the [[The Great Silence|Great Silence]] of the [[Titans|Titans]] began.
 
