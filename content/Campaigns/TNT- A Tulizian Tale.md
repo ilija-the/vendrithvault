@@ -18,11 +18,11 @@ Trønders & Tragons - A Tulizian Tale is an ongoing short campaign ran in person
 > A Tulizian Tale further back in the timeline than any campaign before it, exploring a [[Sanitorium]] still reeling over the [[Adventurer Crisis]], and what may be considered its aftermath, the False Rebellion. It is about 50 years since the [[War Over Haeven]] concluded and the [[The Great Silence|Great Silence]] of the [[Titans|Titans]] began.
 
 # Actors
-The party
-[[Victory Cliffclaw]], a noble kobold commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
-[[Lavender Dulli]], an amuraivarin (half-elven catfolk) with exemplar blood in their veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
-[[Seppo Ilmaren]], the relatively new court mage employed by the Cliffclaws, who suffers from amnesia, as well as anxieties about her past.
-[[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
+The party consists of:
+- [[Victory Cliffclaw]], a noble kobold commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
+- [[Lavender Dulli]], an amuraivarin (half-elven catfolk) with exemplar blood in their veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
+- [[Seppo Ilmaren]], the relatively new court mage employed by the Cliffclaws, who suffers from amnesia, as well as anxieties about her past.
+- [[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
 NPCs include but are not limited to:
 - Trett and co
@@ -30,13 +30,46 @@ NPCs include but are not limited to:
 - Sheyo the Straight-Shooter
 - Viceroy-Inspector Kama Lille
 - The Master-in-Waiting of the de Fosters
-- Teach of the Silver Pipes (Thieves' Guild), replacing Baker's Dozen running the bar Thirteen's Rest.
-- [[Butch Veracidy]]
-- [[Bull]], the bounty hunter outlaw
+- Teach of the [[Silver Pipes]], replacing Baker's Dozen running the bar Thirteen's Rest.
+- [[Butch Veracidy]], the butcher turned guildmaster.
+- [[Bull]], the bounty hunter outlaw.
+- Kav, the scavenging kobold.
+- Racket, the Rakker Gremlin.
 
 # Overview
 
 ### Start of a Tulizian Tale
 
 
-### Farmstead of F
+Sessions:
+1. Welcome to Tuliziah
+2. Hunt for the Hunter
+3. Two-Shot Shootout
+
+### Farmstead of Fate
+
+
+Sessions:
+1. Into the Mist
+2. Fated Encounter
+
+### Ruin to Ruin
+
+Sessions:
+6. Onwards to Ruin
+7. Smell of a Trap
+8. Horns of a Bull
+
+
+### Forbidden Knowledge
+
+
+Sessions:
+TBD!
+
+### Haunted by the Past
+
+
+
+Sessions: 
+TBD!
