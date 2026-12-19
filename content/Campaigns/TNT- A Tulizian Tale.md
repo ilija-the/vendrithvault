@@ -25,17 +25,19 @@ The party consists of:
 - [[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
 NPCs include but are not limited to:
-- Trett, the tragic thief ysoki
-- Katishiya, the orcen merchant
-- Sheyo the Straight-Shooter
-- Viceroy-Inspector Kama Lille
-- Master-in-Waiting Graz Yougana of house de Foster
+- Trett, the tragic thief ysoki. %%Lost his kobold comrades Guan (female) and Coar (male).%%
+- Katishiya, the orcen merchant.
+- Sheyo the Straight-Shooter.
+- Viceroy-Inspector Kama Lille.
+- Master-in-Waiting Graz Yougana of house de Foster.
 - Teach of the [[Silver Pipes]], replacing Baker's Dozen running the bar Thirteen's Rest.
+- Gnomish merchant Skygge, formerly close to Trett.
+- Nainu, her sons Ne and Nu, and her granddaughter Zoushea.
 - [[Butch Veracidy]], the butcher turned guildmaster.
 - [[Bull]], the bounty hunter outlaw.
 - Melody and Lyra, a priestess and priestess-in-training of the [[Immortal Memory]].
 - Kav, the scavenging kobold.
-- Racket, the Rakker Gremlin.
+- Racket, the Fireworks-making Rakker Gremlin.
 %%
 - The mysterious slime.
 - The mage student and his lover, victims of Gounleish' destruction.
@@ -44,6 +46,7 @@ NPCs include but are not limited to:
 - Knight Massiri.
 - The Orcen Academic.
 - The Vengeful Spirit, possibly the lost de Foster.
+- Disman Diez.
 %%
 
 # Overview
