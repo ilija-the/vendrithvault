@@ -52,13 +52,15 @@ Sessions:
 3. Two-Shot Shootout
 
 ### Farmstead of Fate
-The investigation in Tuliziah points to a farmstead on the outskirts of town, once supplying the brewery in town but now abandoned due to fears of its haunting. Speaking to the young girl Zoushea's grandma Nainu, she explains that her children Ne and Nu have gone missing at that farmstead. The party heads into it, armed and ready for a confrontation with Bull, and hoping to find the lost Ne and Nu. What they find is a fiery trap clearly intended for somebody pursuing Bull's hostage. The party finally faces a pair of hell hounds and a haunted scarecrow, before saving Trett from being taken by a mysterious creature with sacks on their hands. 
+The investigation in Tuliziah points to a farmstead on the outskirts of town, once supplying the brewery in town but now abandoned due to fears of its haunting. Speaking to the young girl Zoushea's grandma Nainu, she explains that her children Ne and Nu have gone missing at that farmstead. The party heads into it, armed and ready for a confrontation with Bull, and hoping to find the lost Ne and Nu. What they find is a fiery trap clearly intended for somebody pursuing Bull's hostage. The party finally faces a pair of hell hounds and a haunted scarecrow, before saving Trett from being taken by a mysterious creature with sacks on their hands. It is only after this the party is introduced to Butch Veracidy, the new guildmaster of the Voracious Flowers and the owner of the estate, whom treats them to a lengthy lesson on butchering and a delicious meal - as well as the clue that Bull has gone northwest, towards the ruined city of Gounleish.
 
 Sessions:
 1. Into the Mist
 2. Fated Encounter
 
 ### Ruin to Ruin
+The part travels towards the ruins of Gounleish, a city totally destroyed in the [[False Rebellion]], knowing they're hot on the tail of Bull and his hostage. Knowing the anniversary of the rebellion is coming up in mere days, the party hastens their search for Mink's mentor. In the ruins they find and ally with Kav, the scavenger kobold, and learn of a 
+
 
 Sessions:
 6. Onwards to Ruin
