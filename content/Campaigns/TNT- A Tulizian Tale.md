@@ -48,7 +48,7 @@ NPCs include but are not limited to:
 - The Orcen Academic.
 - The Vengeful Spirit, possibly the lost de Foster.
 - Disman Diez.
-- The Manor
+- The Manor worker seeking the return of two prized servants.
 %%
 
 # Overview
