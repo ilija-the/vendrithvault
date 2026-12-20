@@ -1,6 +1,10 @@
 ---
 aliases:
   - Mogxan Viceroys
+tags:
+  - places/mogxa
+  - culture
+  - society
 ---
 
 The [[Mogxan Empire]], including its current form as the "Principalities of Mogxa" under the [[Sanitorium]], has long had a variety of types of viceroys and governors running various districts of the realm. While there are a variety of actual titles, these are collectively called Princes, Viceroys or Governors. These titles often come from noble standing, though a number of long-governing houses lost their roles when standing up against the Sanitorium, such as during the [[Sanitine Wars]] or the [[False Rebellion]].
