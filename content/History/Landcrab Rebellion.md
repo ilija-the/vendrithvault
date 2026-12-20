@@ -2,6 +2,7 @@
 aliases:
   - Landcrab Plot
   - Blackout Parade
+  - Blackout Rebellion
 tags:
   - campaigns/landcrab-plot
   - events

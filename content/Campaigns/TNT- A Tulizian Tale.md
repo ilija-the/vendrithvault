@@ -24,6 +24,9 @@ The party consists of:
 - [[Lavender Dulii]] (or Lav), an [[Amurrun|amur]][[Aiuvarin|aiuvarin]] with exemplar blood in his veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
 - [[Seppo Ilmaren]], a [[Shoony|shoony]] far from [[Ferweth]], and relatively new court mage employed by the Cliffclaws. She suffers from amnesia, as well as anxieties about her past.
 - [[Mink Nimble]], a Galaen [[Sha-Rif]] and [[Kholo|ant-kholo]] gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
+%%
+- The stand-in
+%%
 
 ## NPCs
 NPCs include but are not limited to:

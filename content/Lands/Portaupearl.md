@@ -26,7 +26,7 @@ Crimsonred is a large open plaza that is sometimes used for public gatherings su
 
 ### Friedport Floods
 
-Not long after the [[Landcrab Plot]] and [[Friedport Reforms]], long periods of harsh weather ensued and multiple violent floods damaged the city. Portaupearl, the harbour district, took the brunt of this damage. Apparently built on unstable grounds, much of the district and its buildings fell into the sea. The damage and its consequences are still being assessed.
+Not long after the [[Landcrab Rebellion]] and [[Friedport Reforms]], long periods of harsh weather ensued and multiple violent floods damaged the city. Portaupearl, the harbour district, took the brunt of this damage. Apparently built on unstable grounds, much of the district and its buildings fell into the sea. The damage and its consequences are still being assessed.
 
 
 
