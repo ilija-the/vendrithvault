@@ -11,7 +11,7 @@ aliases:
 # Overview
 **Setting** [[Mogxa#Guardian Districts|Guardian Mogxa]], centred on [[Tuliziah]], in 124X ADc.
 **Players** Phase, Pit, Nutemmie, Potato
-**Time** 5-15 sessions, late 2026 to early 2027.
+**Time** ~15 sessions, late 2026 to early 2027.
 
 A Tulizian Tale is an ongoing short campaign ran in person. It sees a small party of adventurers pursuing a stolen family treasure of books belonging to the [[House Cliffclaw]], aided by the allied [[House Dulii|Secret House of Dulii]]. The treasure was last seen with the infamous bounty hunter [[Bull]], who also has an abductee with him. 
 
