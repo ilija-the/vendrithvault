@@ -1,5 +1,6 @@
 ---
 tags:
+  - lists
 ---
 
 The Knights of the Round Table are the knights assigned to each of the [[Philosophers of the Round|Philosophers]] (also known as Sanitationists) that governs the [[Sanitorium]]. Each philosopher gets two knights each, creating a sort of [[Trinities|trinity]]. Whereas the philosophers create the theories, rules and goals, the knights put their wishes into action. Knights are also responsible for the safety of their chosen Sanitationist, and of the Round Table as a whole, meaning one knight usually stays near their Sanitationist's side at all times. Knights are assigned when a Sanitationist is, and it has become a political norm for at least one of the knights to be selected based on the entire Round Table's wishes, and not the Sanitationist choosing both of his own.
