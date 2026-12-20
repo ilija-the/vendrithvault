@@ -1,0 +1,4 @@
+
+The Silver Pipes are a [[Societies of Mogxa|Mogxan Society]] that in reality acts as the local Thieves' Guild of [[Tuliziah]]. These thieves rose to ascendancy as the [[Voracious Flowers]] of Tuliziah fell out of favour, leading the Pipes to have a silver grip on the town. The guild has run on hard times after the disappearance of multiple consecutive guild leaders, believed to be the result of the [[Curse of Tuliziah]], leading to chaos as nobody wishes to take on the role. Their failures to re-organise has led to failing their bribes to the corrupt Tulizian guard, leading to further troubles.
+
+The Silver Pipes have a site under the town, only known as acces
