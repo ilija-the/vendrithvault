@@ -11,6 +11,6 @@ The [[Mogxan Empire]], including its current form as the "Principalities of Mogx
 
 [[Zardoba]] is special for having once had a "Governor-King," given a variety of powers usually reserved for the emperor, including the decision to wage war across the sea and make minor adjustments to tariff and mercantile law. 
 
-On certain occasions, a government official can be tasked with a mission and
+On certain occasions, a government official can be tasked with a mission and given a rank of equal weight to the Viceroy, for a temporary duration and towards a particular goal. One such title is Viceroy-Inspector (which [[Kama Lille]] has borne).
 
 [[Mogxan Master System|Masters]] are underlaid the Viceroys.
