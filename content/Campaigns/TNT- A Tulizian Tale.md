@@ -18,12 +18,14 @@ A Tulizian Tale is an ongoing short campaign ran in person. It sees a small part
 > A Tulizian Tale further back in the timeline than any campaign before it, exploring a [[Sanitorium]] still reeling over the [[Adventurer Crisis]], and what may be considered its aftermath, the False Rebellion. It is about 50 years since the [[War Over Haeven]] concluded and the [[The Great Silence|Great Silence]] of the [[Titans|Titans]] began.
 
 # Actors
+## Party - The Tulips
 The party consists of:
 - [[Victory Cliffclaw]] (or Vic), a noble [[Kobolds|kobold]] commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
 - [[Lavender Dulii]] (or Lav), an [[Amurrun|amur]][[Aiuvarin|aiuvarin]] with exemplar blood in his veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
 - [[Seppo Ilmaren]], a [[Shoony|shoony]] far from [[Ferweth]], and relatively new court mage employed by the Cliffclaws. She suffers from amnesia, as well as anxieties about her past.
 - [[Mink Nimble]], a Galaen [[Sha-Rif]] and [[Kholo|ant-kholo]] gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
+## NPCs
 NPCs include but are not limited to:
 - [[Trett]], the tragic thief ysoki. Lost his kobold comrades Guan ♀ and Coar ♂.
 - [[Katishiya]], the clever orcen merchant.
