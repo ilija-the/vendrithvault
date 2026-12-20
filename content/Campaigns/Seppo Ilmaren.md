@@ -8,6 +8,7 @@ tags:
   - classes/wizard
   - places/mogxa
   - campaigns/tnt-att
+  - people/pc
 pronouns: She/Her
 Birth:
 Status:

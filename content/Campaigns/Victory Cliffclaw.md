@@ -4,6 +4,7 @@ tags:
   - places/mogxa
   - classes/commander
   - campaigns/tnt-att
+  - people/pc
 pronouns: He/Him
 Birth:
 Status:

@@ -8,6 +8,7 @@ tags:
   - places/mogxa
   - classes/exemplar
   - campaigns/tnt-att
+  - people/pc
 pronouns: He/Him
 player: Potato
 Birth:

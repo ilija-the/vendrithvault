@@ -7,6 +7,7 @@ tags:
   - places/mogxa
   - classes/gunslinger
   - campaigns/tnt-att
+  - people/pc
 player: Pit
 pronouns: He/Him
 Birth:
