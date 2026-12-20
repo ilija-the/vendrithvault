@@ -71,7 +71,7 @@ Sessions:
 2. Fated Encounter
 
 ### From Ruin to Ruin
-The part travels towards the ruins of Gounleish, a city totally destroyed in the [[False Rebellion]], knowing they're hot on the tail of Bull and his hostage. Knowing the anniversary of the rebellion is coming up in mere days, the party hastens their search for Mink's mentor. In the ruins they find and ally with Kav, the scavenger kobold, and learn of a fireworks-making gremlin called Racket working with Bull. The party also discovers a hidden catacomb of the Immortal Memory, and pieces of a sentient, learning slime. Managing to catch and pressure a Scrit scavenging the city for books on the orders of Racket, the party attempts to lure him out before the final confrontation.
+The part travels towards the ruins of [[Gounleish]], a city totally destroyed in the [[False Rebellion]], knowing they're hot on the tail of Bull and his hostage. Knowing the anniversary of the rebellion is coming up in mere days, the party hastens their search for Mink's mentor. In the ruins they find and ally with Kav, the scavenger kobold, and learn of a fireworks-making gremlin called Racket working with Bull. The party also discovers a hidden catacomb of the Immortal Memory, and pieces of a sentient, learning slime. Managing to catch and pressure a Scrit scavenging the city for books on the orders of Racket, the party attempts to lure him out before the final confrontation.
 
 Sessions:
 6. Onwards to Ruin

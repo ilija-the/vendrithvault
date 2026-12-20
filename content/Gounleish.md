@@ -1,0 +1,2 @@
+
+Gounleish is a former settlement of [[Mogxa#Guardian Districts|Guardian Mogxa]] sitting on the southern shore of [[Lake Gou-Ilmaren]], which was completely destroyed in the [[False Rebellion]]. The few survivors who were nearby during the incident described it as a "constant thundering crackling," and some tell of an enormous explosion or light splitting the sky open. The official account is that the incident was caused by [[Crusaders|Crusaders]] and discontent [[Kobolds|Kobold]] noble families, including [[House Cliffclaw]] 
