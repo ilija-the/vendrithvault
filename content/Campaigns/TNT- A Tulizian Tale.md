@@ -34,7 +34,7 @@ NPCs include but are not limited to:
 - [[Teach]] of the [[Silver Pipes]] (the local thieves' guild), replacing Baker's Dozen running the front-operation bar "Thirteen's Rest."
 - The mysterious door-man of the Silver Pipes, visible only as a glinting eye in the creak of their fortified iron door.
 - Gnomish merchant [[Skyge]], formerly close to Trett.
-- Nainu, her sons Ne and Nu, and her granddaughter Zoushea.
+- [[Nainu's Family|Nainu]], her sons Ne and Nu, and her granddaughter Zoushea.
 - [[Butch Veracidy]], the butcher turned guildmaster.
 - [[Bull]], the bounty hunter outlaw.
 - Melody and Lyra, the wandering priestess and priestess-in-training of the [[Immortal Memory]].
