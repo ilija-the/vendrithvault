@@ -1,0 +1,2 @@
+
+The Curse of Tuliziah is a supposed [[Curses|curse]] haunting the town of [[Tuliziah]], founded in the aftermath of the destruction of [[Gounleish]] in the [[False Rebellion]]. It is understood to disappear people in the night, ranging from beggars to elites. Details of how the curse works are rarely agre
