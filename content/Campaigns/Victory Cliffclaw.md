@@ -3,6 +3,7 @@ tags:
   - ancestries/kobold
   - places/mogxa
   - classes/commander
+  - campaigns/tnt-att
 pronouns: He/Him
 Birth:
 Status:

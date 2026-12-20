@@ -7,6 +7,7 @@ tags:
   - ancestries/shoony
   - classes/wizard
   - places/mogxa
+  - campaigns/tnt-att
 pronouns: She/Her
 Birth:
 Status:

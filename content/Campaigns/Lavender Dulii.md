@@ -7,6 +7,7 @@ tags:
   - ancestries/aiuvarin
   - places/mogxa
   - classes/exemplar
+  - campaigns/tnt-att
 pronouns: He/Him
 player: Potato
 Birth:

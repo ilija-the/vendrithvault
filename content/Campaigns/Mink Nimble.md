@@ -6,6 +6,7 @@ tags:
   - places/galae
   - places/mogxa
   - classes/gunslinger
+  - campaigns/tnt-att
 player: Pit
 pronouns: He/Him
 Birth:
