@@ -1,6 +1,11 @@
 ---
 tags:
   - lists
+aliases:
+  - Knight
+  - Knight-General
+  - Zisquire
+  - Squire-Elect
 ---
 
 The Knights of the Round Table are the knights assigned to each of the [[Philosophers of the Round|Philosophers]] (also known as Sanitationists) that governs the [[Sanitorium]]. Each philosopher gets two knights each, creating a sort of [[Trinities|trinity]]. Whereas the philosophers create the theories, rules and goals, the knights put their wishes into action. Knights are also responsible for the safety of their chosen Sanitationist, and of the Round Table as a whole, meaning one knight usually stays near their Sanitationist's side at all times. Knights are assigned when a Sanitationist is, and it has become a political norm for at least one of the knights to be selected based on the entire Round Table's wishes, and not the Sanitationist choosing both of his own.
@@ -11,6 +16,8 @@ List of known knights include:
 - Dimitri, the General who deals in Death.
 - Mar. Knight of Neu.
 - Sir Massiri. Famous minotaur knight, popular with the people.
+
+The Knights of the Round can recognise brave individuals they think may one day be a worthy candidate for their training, a normative requirement for being selected as a knight. These people are given the title of Zisquire (alternatively, Squire-Elect).
 
 While the knights vary in attire, the standard official uniform is reminiscent of the [[Draconic Legions]], the former elite forces of the [[Kobold Throne]] known for their wide-brimmed metal helmets with horns.^1
 
