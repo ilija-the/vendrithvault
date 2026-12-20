@@ -27,7 +27,7 @@ The party consists of:
 NPCs include but are not limited to:
 - Trett, the tragic thief ysoki. Lost his kobold comrades Guan (female) and Coar (male).
 - Katishiya, the orcen merchant.
-- Sheyo the Straight-Shooter.
+- [[Sheyo the Straight-Shooter]].
 - Viceroy-Inspector Kama Lille.
 - Master-in-Waiting Graz Yougana of [[House de Foster]].
 - Teach of the Silver Pipes (the local thieves' guild), replacing Baker's Dozen running the front-operation bar "Thirteen's Rest."
