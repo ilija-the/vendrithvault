@@ -5,6 +5,7 @@ tags:
   - ancestries/kholo
   - places/galae
   - places/mogxa
+  - classes/gunslinger
 player: Pit
 pronouns: He/Him
 Birth:
