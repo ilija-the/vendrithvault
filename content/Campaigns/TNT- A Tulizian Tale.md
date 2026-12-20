@@ -39,7 +39,7 @@ NPCs include but are not limited to:
 - [[Bull]], the bounty hunter outlaw.
 - Melody and Lyra, the wandering priestess and priestess-in-training of the [[Immortal Memory]].
 - Kav, the scavenging kobold.
-- Racket, the Fireworks-making Rakker Gremlin.
+- Racket, the Fireworks-making [[Rakker]] [[Gremlins|Gremlin]].
 %%
 - Too Old For This, Mink Nimble's ex-crusader mentor.
 - The mysterious slime.

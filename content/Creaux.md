@@ -7,7 +7,7 @@ tags:
   - places/mogxa
 ---
 
-Creaux are a type of flower found in parts of [[Mogxa]], normally of a beautiful pink colour and bearing only a slight but nice fragrance. They come in two rare varieties - a Golden coloured Creaux with a somewhat stronger and unique smell, selling as a rarity - and a Yellow-Green Creaux which is highly poisonous, and can be turned into the poison known as "Creauxine." 
+Creaux are a type of flower found in parts of [[Mogxa]], normally of a beautiful pink colour and bearing only a slight but nice fragrance. They come in two rare varieties - a Golden coloured Creaux with a somewhat stronger and unique smell, selling as a rarity - and a Yellow-Green Creaux which is highly poisonous, and can be turned into the poison known as "Creauxine." This poison is more known in tales than reality due to its rarity, but is thought to turn its victims' eyes green before they spontaneously pop out and knock the victim unconscious or dead.
 
 ---
 
