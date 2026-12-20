@@ -25,17 +25,17 @@ The party consists of:
 - [[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
 NPCs include but are not limited to:
-- Trett, the tragic thief ysoki. %%Lost his kobold comrades Guan (female) and Coar (male).%%
+- Trett, the tragic thief ysoki. Lost his kobold comrades Guan (female) and Coar (male).
 - Katishiya, the orcen merchant.
 - Sheyo the Straight-Shooter.
 - Viceroy-Inspector Kama Lille.
 - Master-in-Waiting Graz Yougana of house de Foster.
-- Teach of the [[Silver Pipes]], replacing Baker's Dozen running the bar Thirteen's Rest.
+- Teach of the Silver Pipes (the local thieves' guild), replacing Baker's Dozen running the front-operation bar "Thirteen's Rest."
 - Gnomish merchant Skygge, formerly close to Trett.
 - Nainu, her sons Ne and Nu, and her granddaughter Zoushea.
 - [[Butch Veracidy]], the butcher turned guildmaster.
 - [[Bull]], the bounty hunter outlaw.
-- Melody and Lyra, a priestess and priestess-in-training of the [[Immortal Memory]].
+- Melody and Lyra, the wandering priestess and priestess-in-training of the [[Immortal Memory]].
 - Kav, the scavenging kobold.
 - Racket, the Fireworks-making Rakker Gremlin.
 %%
@@ -44,9 +44,11 @@ NPCs include but are not limited to:
 - The Manor Lord.
 - Sanitationist Neu and his knight Mar.
 - Knight Massiri.
+- Sir Halvinos
 - The Orcen Academic.
 - The Vengeful Spirit, possibly the lost de Foster.
 - Disman Diez.
+- The Manor
 %%
 
 # Overview
