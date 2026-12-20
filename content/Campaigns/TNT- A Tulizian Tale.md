@@ -29,7 +29,7 @@ NPCs include but are not limited to:
 - [[Katishiya]], the clever orcen merchant.
 - [[Sheyo]], a bounty-hunting tripkee on the path of revenge.
 - [[Mogxan Princes|Viceroy-Inspector]] [[Kama Lille]], the kobold Sanitationist rooting out local corruption.
-- Master-in-Waiting Graz Yougana of [[House de Foster]].
+- Master-in-Waiting  [[Graz Yougana]] of [[House de Foster]].
 - Teach of the Silver Pipes (the local thieves' guild), replacing Baker's Dozen running the front-operation bar "Thirteen's Rest."
 - Gnomish merchant Skygge, formerly close to Trett.
 - Nainu, her sons Ne and Nu, and her granddaughter Zoushea.
