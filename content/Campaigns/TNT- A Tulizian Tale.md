@@ -19,14 +19,14 @@ A Tulizian Tale is an ongoing short campaign ran in person. It sees a small part
 
 # Actors
 The party consists of:
-- [[Victory Cliffclaw]] (or Vic), a noble kobold commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
+- [[Victory Cliffclaw]] (or Vic), a noble [[Kobolds|kobold]] commander looking to restore his house's honour from the damage it suffered during the [[False Rebellion]].
 - [[Lavender Dulii]] (or Lav), an [[Amurrun|amur]][[Aiuvarin|aiuvarin]] with exemplar blood in his veins, who grew up with Victory. Used to hiding from and undermining the law, despite his noble upbringing.
-- [[Seppo Ilmaren]], the relatively new court mage employed by the Cliffclaws, who suffers from amnesia, as well as anxieties about her past.
-- [[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
+- [[Seppo Ilmaren]], a [[Shoony|shoony]] far from [[Ferweth]], and relatively new court mage employed by the Cliffclaws. She suffers from amnesia, as well as anxieties about her past.
+- [[Mink Nimble]], a Galaen [[Sha-Rif]] and [[Kholo|ant-kholo]] gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
 NPCs include but are not limited to:
 - [[Trett]], the tragic thief ysoki. Lost his kobold comrades Guan ♀ and Coar ♂.
-- Katishiya, the clever orcen merchant.
+- [[Katishiya]], the clever orcen merchant.
 - [[Sheyo]], a bounty-hunting tripkee on the path of revenge.
 - [[Mogxan Princes|Viceroy-Inspector]] [[Kama Lille]], the kobold Sanitationist rooting out local corruption.
 - Master-in-Waiting Graz Yougana of [[House de Foster]].
