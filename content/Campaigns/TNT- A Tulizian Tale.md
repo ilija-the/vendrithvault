@@ -25,7 +25,7 @@ The party consists of:
 - [[Mink Nimble]], a Galaen Sha-Riff and ant kholo gunslinger, who accompanied the hunt for Bull to retrieve his kidnapped mentor.
 
 NPCs include but are not limited to:
-- [[Trett]], the tragic thief ysoki. Lost his kobold comrades Guan (female) and Coar (male).
+- [[Trett]], the tragic thief ysoki. Lost his kobold comrades Guan ♀ and Coar ♂.
 - Katishiya, the clever orcen merchant.
 - [[Sheyo the Straight-Shooter]], a bounty-hunting tripkee on the path of revenge.
 - [[Mogxan Princes|Viceroy-Inspector]] [[Kama Lille]], the kobold Sanitationist rooting out local corruption.
