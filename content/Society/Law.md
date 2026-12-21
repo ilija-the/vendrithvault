@@ -4,8 +4,9 @@ tags:
   - society
 ---
 
-Related to [[Government]] and [[Bureaucracy]]. There are a number of legal systems around the world of Vendrith, regulating behaviour, settling disputes and acting out punitive or restorative action in the name of justice and righteousness.
+Related to [[Government]] and [[Bureaucracy]]. There are a number of legal systems around the world of Vendrith, regulating behaviour, settling disputes and acting out punitive or restorative action in the name of justice and righteousness. Law comes in the three main forms of Natural, Imperial and Spiritual Law; which both courts and rulers have obligations towards.
 
+## Types of Law
 Law can be broken down into three main sources:
 - **Natural Law.** This type of law is thought to already exist in the way the world works, but is discovered through practice over centuries. It is often quite grassroots in nature, established by common folk's practice, which leaders often have no choice but to respect.
 - **Imperial Law.** This is law established from the top-down, usually only by powerful kings or emperors. These are usually far and few between, but can be immensely influential when they are passed, usually as a large codex or reform. Imperial Law is often a codification of principles or laws found elsewhere, though usually formed in such a way it forwards governance.
@@ -15,7 +16,9 @@ In addition to the three main forms of law, there is also one or two more forms 
 
 Courts and judges usually have an obligation to a combination of these forms of law.
 
+> [!important] **Idurian Law**
+> A particularly revered form of Imperial Law is the **Idurian Law** established under [[Resting Crown|God-King Idur]]'s reign. Under his relatively short reign, the unification of a [[Canath]]-[[Mogxa|Mogxan]] realm and passing of a large legal code has resulted in there being an important shared framework across the various realms left behind. A number of realms outside of Idur's reign have also adopted parts of the Idurian Code. Merchants, mercenaries and travellers are in large part protected by and rely on the shared Idurian Law across the borders. While it can and has been overruled by newer laws and rulers, doing so risks harming one's reputation, as most would like to maintain a reputation as a worthy successor.
+
+## By Region
+### Mogxa
 Even in the Sanitorium, where the worship of Titans and organisation of churches around such deific figures has generally been outlawed, Spiritual Law lives on. It does so mainly through the [[Societies of Mogxa|Mogxan Societies]], as well as existing as a chief consideration and responsibility of the [[Philosophers of the Round]]. Natural Law can also be found in their most extreme form in the [[People's Tribunals]].
-
-A particularly revered form of Imperial Law is the **Idurian Law** established under [[Resting Crown|God-King Idur]]'s reign. Under his relatively short reign, the unification of a [[Canath]]-[[Mogxa|Mogxan]] realm and passing of a large legal code has resulted in there being an important shared framework across the various realms left behind. A number of realms outside of Idur's reign have also adopted parts of the Idurian Code. Merchants, mercenaries and travellers are in large part protected by and rely on the shared Idurian Law across the borders. While it can and has been overruled by newer laws and rulers, doing so risks harming one's reputation, as most would like to maintain a reputation as a worthy successor.
-
