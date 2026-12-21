@@ -12,10 +12,15 @@ The [[Titans]] often entered into [[Titan Trinities]] representing different app
 In other traditions, trinities are supposed to represent more or less equal positions. Sometimes the triangle is inverted, with the two positions on top representing offshoots from the original position at the bottom.
 
 List of cosmic and natural trinities (including the [[3+1 Theorem|3+1 Format]]):
+- The traditions of [[Magic]]
+	- [[Primal Magic]]
+	- [[Divine Magic]]
+	- [[Arcane Magic]]
+	- ([[Occu]])
 - The [[Sibling Dragons]]
 	- Velf
 	- Tritas
-	- Kiya.
+	- Kiya
 - The Three Greatest Gods
 	- [[Sibling Dragons|Nourishing Bulwark]]
 	- [[Creator Monkey|Painter Monkey]]
@@ -25,7 +30,12 @@ List of cosmic and natural trinities (including the [[3+1 Theorem|3+1 Format]]):
 	- [[Free Lord]]
 	- [[Steel Lord]]
 	- [[Horde Lord]]
-	- [[Lost Lord|Lost Lord]]
+	- ([[Lost Lord|Lost Lord]])
+- The [[Medicine|Humours of Medicine]]
+	- Ichor
+	- Pest
+	- Grit
+	- (Adonis)
 
 List of socially constructed trinities (including 3+1):
 - [[Societies of Mogxa]]
