@@ -41,3 +41,6 @@ Law is usually settled by the Shamans in Vön, though if it is of grave enough c
 
 #### Eyne
 On the floating Eyne of Canath, is used to be tradition to not afford the worst criminals the luxury of being transported down to the world below for their sentence. As such, the worst sentence one could receive was to be ordered to jump off the eyne.
+
+### Galae
+In more recent history, Galaen villages have had their justice managed by the position of [[Sha-Rif]], roughly translating to "peacekeeper of the villages."
