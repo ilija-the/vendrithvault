@@ -1,13 +1,14 @@
 ---
 aliases:
   - Trinity
+  - Numerology
 tags:
   - cosmos
   - culture
 ---
-A great many of the stories, teachings, structures and symbols of Vendrith come in threes. One example is the [[Sibling Dragons]] themselves. Another is the three-part nature of the [[Mythos of Vendrith]] they are but one third of.
+A great many of the stories, teachings, structures and symbols of Vendrith come in threes - which is seen as the natural and holy ordering of the universe. While trinities are sometimes seen as co-equal positions, it is more common to see them as 'upward facing' triangles, where there are two opposing positions at the bottom, and an enlightened middle position that rises above the simple dichotomy. Still, even in these understandings, each part is seen as necessary for the whole to exist.
 
-The [[Titans]] often entered into [[Titan Trinities]] representing different approaches or perspectives to similar subjects. In this tradition it is common to see one titan as above the others in a hierarchy akin to the shape of a triangle pointing upward.
+The [[Titans]] often entered into [[Titan Trinities]] representing different approaches or perspectives to similar subjects. O
 
 In other traditions, trinities are supposed to represent more or less equal positions. Sometimes the triangle is inverted, with the two positions on top representing offshoots from the original position at the bottom.
 
