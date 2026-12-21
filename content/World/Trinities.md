@@ -12,11 +12,16 @@ The [[Titans]] often entered into [[Titan Trinities]] representing different app
 In other traditions, trinities are supposed to represent more or less equal positions. Sometimes the triangle is inverted, with the two positions on top representing offshoots from the original position at the bottom.
 
 List of cosmic and natural trinities (including the [[3+1 Theorem|3+1 Format]]):
+- The [[Medicine|Humours of Medicine]]
+	- Ichor
+	- Pest
+	- Grit
+	- (Adonis)
 - The traditions of [[Magic]]
-	- [[Primal Magic]]
-	- [[Divine Magic]]
-	- [[Arcane Magic]]
-	- ([[Occu]])
+	- [[Primal Magic|Primal]]
+	- [[Divine Magic|Divine]]
+	- [[Arcane Magic|Arcane]]
+	- ([[Occult Magic|Occult]])
 - The [[Sibling Dragons]]
 	- Velf
 	- Tritas
@@ -31,13 +36,9 @@ List of cosmic and natural trinities (including the [[3+1 Theorem|3+1 Format]]):
 	- [[Steel Lord]]
 	- [[Horde Lord]]
 	- ([[Lost Lord|Lost Lord]])
-- The [[Medicine|Humours of Medicine]]
-	- Ichor
-	- Pest
-	- Grit
-	- (Adonis)
 
 List of socially constructed trinities (including 3+1):
+- [[Gender, Relationship and Marriage Customs|Marriage]]
 - [[Societies of Mogxa]]
 	- [[Painter Societies]]
 	- [[Wheel Societies]]
@@ -57,3 +58,7 @@ List of socially constructed trinities (including 3+1):
 	- The Castles
 	- The Monastery
 	- (The Sects)
+- The former ruling factions of [[Friedport]]
+	- The Uniforms
+	- The Patrollers
+	- The Mariners
