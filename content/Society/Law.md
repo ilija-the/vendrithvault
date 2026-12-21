@@ -36,4 +36,8 @@ Idurian Law is of extreme importance in the many realms of Canath, given the lac
 
 In many places in Canath, one can reduce one's sentence or get off entirely if one offers to fight as a gladiator or against a known monstrous threat.
 
-On the floating Eyne of Canath, is used to be tradition to not afford the worst criminals the luxury of being transported down
+#### Vön
+Law is usually settled by the Shamans in Vön, though if it is of grave enough character a suspect may be sent to the Canathi King (in Riverside) to stand trial under Canathi customs. The former is preferable, because capital punishment i
+
+#### Eyne
+On the floating Eyne of Canath, is used to be tradition to not afford the worst criminals the luxury of being transported down to the world below for their sentence. As such, the worst sentence one could receive was to be ordered to jump off the eyne.
