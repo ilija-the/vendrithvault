@@ -6,6 +6,7 @@ tags:
 
 Related to [[Government]] and [[Bureaucracy]]. There are a number of legal systems around the world of Vendrith, regulating behaviour, settling disputes and acting out punitive or restorative action in the name of justice and righteousness. Law comes in the three main forms of Natural, Imperial and Spiritual Law; which both courts and rulers have obligations towards.
 
+> Unlike the real world, justice is a rather swift 
 ## Types of Law
 Law can be broken down into three main sources. Courts and judges usually have an obligation to a combination of these forms of law.
 - **Natural Law.** This type of law is thought to already exist in the way the world works, but is discovered through practice over centuries. It is often quite grassroots in nature, established by common folk's practice, which leaders often have no choice but to respect.
@@ -21,6 +22,11 @@ In addition to the three main forms of law, there is also one or two more forms 
 ### Mogxa
 Idurian Law forms the backbone of Imperial Law in the Mogxan Empire and its tributaries, though the Sanitorium has passed a number of large reforms iterating on this code.
 
-Even in the Sanitorium, where the worship of Titans and organisation of churches around such deific figures has generally been outlawed, Spiritual Law lives on. It does so mainly through the [[Societies of Mogxa|Mogxan Societies]], as well as existing as a chief consideration and responsibility of the [[Philosophers of the Round]]. Natural Law can also be found in their most extreme form in the [[People's Tribunals]].
+Even in the Sanitorium, where god-worshipping communities are outlawed, Spiritual Law lives on. It does so mainly through the [[Societies of Mogxa|Mogxan Societies]], as well as being the consideration and responsibility of the [[Philosophers of the Round]] - "we are tasked with saving your souls from yourselves." 
+
+Natural Law can also be found in their most extreme form in the [[People's Tribunals]].
 
 ### Canath
+Idurian Law is of extreme importance in the many realms of Canath, given the lack of large powerful polities that would benefit from breaking away from the mould and passing new major law codes.
+
+In many places in Canath, one can reduce one's sentence or get off entirely if one offers to fight as a gladiator or against a known monstrous threat.
