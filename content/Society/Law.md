@@ -28,7 +28,12 @@ Even in the Sanitorium, where god-worshipping communities are outlawed, Spiritua
 
 Natural Law can also be found in their most extreme form in the [[People's Tribunals]].
 
+#### Fenrunr
+Crimes are mediated by the local political councils, led by chieftains, in Fenrunr - having no separate body of courts. Crimes against the honour of a person or their family are considered the worst kind, and if not resulting in execution or sentence to a duel, one can be so lucky as to only be exiled to the island across the sea.
+
 ### Canath
 Idurian Law is of extreme importance in the many realms of Canath, given the lack of large powerful polities that would benefit from breaking away from the mould and passing new major law codes.
 
 In many places in Canath, one can reduce one's sentence or get off entirely if one offers to fight as a gladiator or against a known monstrous threat.
+
+On the floating Eyne of Canath, is used to be tradition to not afford the worst criminals the luxury of being transported down
