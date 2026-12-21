@@ -12,26 +12,31 @@ The [[Titans]] often entered into [[Titan Trinities]] representing different app
 In other traditions, trinities are supposed to represent more or less equal positions. Sometimes the triangle is inverted, with the two positions on top representing offshoots from the original position at the bottom.
 
 List of cosmic and natural trinities (including the [[3+1 Theorem|3+1 Format]]):
-- [[Sibling Dragons]] Velf, Tritas and Kiya.
-- [[Titan Trinities]]
-- [[Hun Lords]]
+- The [[Sibling Dragons]]
+	- Velf
+	- Tritas
+	- Kiya.
+- The Three Greatest Gods
+	- [[Sibling Dragons|Nourishing Bulwark]]
+	- [[Creator Monkey|Painter Monkey]]
+	- [[First Ascended]]
+- The various [[Titan Trinities]]
+- The [[Hun Lords]] of [[Vilhun]]
 	- [[Free Lord]]
 	- [[Steel Lord]]
 	- [[Horde Lord]]
-	- ([[Lost Lord|Forgotten Lord]])
-
+	- [[Lost Lord|Lost Lord]]
 
 List of socially constructed trinities (including 3+1):
-- [[Guilds of Philosophia]]
-	- [[Faddish Guilds]]
-	- [[Folksy Guilds]]
-	- [[Formal Guilds]]
-
 - [[Societies of Mogxa]]
 	- [[Painter Societies]]
 	- [[Wheel Societies]]
 	- [[Mirror Societies]]
 	- ([[Seeing Societies]])
+- [[Guilds of Philosophia]]
+	- [[Faddish Guilds]]
+	- [[Folksy Guilds]]
+	- [[Formal Guilds]]
 - [[Law|Forms of Law]]
 	- Natural Law
 	- Imperial Law
