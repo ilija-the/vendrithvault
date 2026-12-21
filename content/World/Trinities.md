@@ -8,9 +8,9 @@ tags:
 ---
 A great many of the stories, teachings, structures and symbols of Vendrith come in threes - which is seen as the natural and holy ordering of the universe. While trinities are sometimes seen as co-equal positions, it is more common to see them as 'upward facing' triangles, where there are two opposing positions at the bottom, and an enlightened middle position that rises above the simple dichotomy. Still, even in these understandings, each part is seen as necessary for the whole to exist.
 
-The [[Titans]] often entered into [[Titan Trinities]] representing different approaches or perspectives to similar subjects. O
+The [[Titans]] often entered into [[Titan Trinities]] representing different approaches or perspectives to similar subjects. One of the titans usually took on a higher ranking or moderating role managing two opposing deities.
 
-In other traditions, trinities are supposed to represent more or less equal positions. Sometimes the triangle is inverted, with the two positions on top representing offshoots from the original position at the bottom.
+Sometimes the triangle is inverted, with the two positions on top representing offshoots from the original position at the bottom. Some academics speculate that this is how the process of change occurs: one concept (bottom point of a triangle) gives way for two opposing interpretations (top two points of a triangle), which then becomes a new debate (and a new triangle, with these points now at the bottom) which then has to synthesise into a new enlightened position (a new top point of a triangle). The process then repeats. [[Occult Magic|Occultists]] use this process in reverse in order to deconstruct their way back to lost and hidden knowledge.
 
 List of cosmic and natural trinities (including the [[3+1 Theorem|3+1 Format]]):
 - The [[Medicine|Humours of Medicine]]
