@@ -14,8 +14,8 @@
 >The Great Conqueror [[Resting Crown|Idur]] conquers [[Mogxa]] from the Eastern Kobold Dynasty, forming the first realm spanning [[Iduria|Canath-Mogxa]].
 > 
 >7XX ADc
->An elf awakens in the Zardoban Desert.
->Secret House of Dulli is born.
+>[[Ophelia-Quintilia Dulii]] awakens in the Zardoban Desert.
+>[[House Dulii|Secret House of Dulii]] is born.
 > 
 >796 ADc
 >[[Resting Crown|God-King Idur]] abdicates the throne, the empire immediately fragments.
