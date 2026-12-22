@@ -17,3 +17,6 @@ List of known Philosophers:
 - Jade's Kitsune Wife
 - The figurehead kobold
 - The elderly couple
+- The gnomish one
+- 
+%%
