@@ -57,14 +57,14 @@
 > 
 >1222 ADc
 >[[Bande Aparte]] born.
-> 
->1228 ADc
->[[Grokk]] born.
 >
->122X ADc
+>1226 ADc
 >The Sanitine Wars are considered over, with the Sanitorium having come out as a worthy successor state to the Mogxan Empires.
 >A publicly attenable Roundtable initiation ceremony functions like a crowning ceremony for the new empire.
 >The Sanitorium is considered mighty at the time, but in hindsight this period is called the Paper Tiger Period.
+> 
+>1228 ADc
+>[[Grokk]] born.
 > 
 >1231 ADc
 >[[Treyl D'Jzari]] born.
@@ -75,13 +75,13 @@
 >A number of settlements, including Gounleish, is massacred and destroyed in the [[False Rebellion]]. 
 >The nearby manor-village of Tuliziah takes in refugees and grows in Gounleish' place.
 >The [[House Cliffclaw|Cliffclaw Family]] head is publicly executed for planning a rebellion, his son imprisoned indefinitely, and one of his young grandsons taken into the care of the Sanitorium Estate. Rest of the family scatters to avoid further persecution.
->The Sanitorium takes on a harder line against dissent. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
+>The Sanitorium takes on a harder line against dissent behind the scenes. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
 >The Knights of the Round become increasingly powerful, referred to as the real authority of the realm.
 >
 >1233 ADc
 >[[Punk Weight]] born.
 >[[Saint Karvi Massiri|Karvi Massiri]] born, outside of Singsong.
->The Adventurer Crisis is concluded. The Sanitorium appeases adventurers, mercenaries and secret societies for the time being.
+>The Adventurer Crisis is concluded. The Sanitorium outwardly appeases adventurers, mercenaries and secret societies for the time being.
 >Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture by Chaucer%%.
 >The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
 >
@@ -111,10 +111,10 @@
 >Bande Aparte makes a name for himself helping capture [[Chaucer]].
 >[[Chatwood]] transports the captured Chaucer to [[Veridica]].
 >
->124X/125X ADc
+>125X ADc
 >The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.
 >
->124X/125X ADc
+>125X ADc
 >Sanitorium influence over the [[Horizan Guild Association|HGA]] rises, Crusaders begin falling out with them.
 >
 >1250 ADc
