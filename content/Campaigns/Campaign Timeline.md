@@ -47,6 +47,9 @@
 >
 >1203 ADc
 >[[Chatwood]] born.
+>.
+>1218 ADc
+>[[Mink Nimble]] born in 
 > 
 >1219 ADc
 >[[Petunia Beaumont]] born.
