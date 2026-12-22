@@ -18,8 +18,8 @@
 >[[House Dulii|Secret House of Dulii]] is born.
 > 
 >796 ADc
->[[Resting Crown|God-King Idur]] abdicates the throne, the empire immediately fragments.
->Period of competition known as Mogxan Interregnum begins.
+>[[Resting Crown|God-King Idur]] abdicates the throne, the empire immediately fragments, albeit in a rather peaceful manner.
+>Period of increasing competition between successor states in Mogxa, known as Mogxan Interregnum begins.
 > 
 >856 ADc
 >Mogxan interregnum ends, [[Western Kobold Dynasty]] established as emperor.
