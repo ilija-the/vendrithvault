@@ -136,14 +136,14 @@
 >[[Jed]] is surprise-invaded by Crusaders. They captured large parts, but failed to capture the capital of Jedaia. Control of the island is now split.
 > 
 >1252 ADc
->[[Ashur Holdok]] born, in Galae.
+>[[Ashur Holdok|Ashur]] born, in Galae.
 >[[Monlan Qiproth]] born.
 >==[[Campaigns#Galaen Wilds|Galaen Wilds]] campaign?==
 >Bande Aparte leads and wins a siege in the [[March of the Corpse Flowers]].
->Ashur is found as an orphaned baby on the battlefield, taken in by 
+>Ashur is found as an orphaned baby on the battlefield, taken in by [[Borgrumm Holdok]]. 
 > 
 >1253 ADc
->[[Pike]] born.
+>[[Pike]] born, in Horiza.
 >
 >1255 ADc
 >[[Sheppie]] hatched, in Galae.
@@ -172,7 +172,7 @@
 > 
 >1263 ADc
 >[[Wereforged]] project begins.
->[[Sir Gordon|Gordon]] created as [[Wereforged|wereforged]].
+>[[Sir Gordon|Gordon]] created as [[Wereforged|wereforged]], in Philosophia.
 >
 >126X ADc
 >The Peacemakers are ousted from any prominent position of power and disassembled.
@@ -183,13 +183,13 @@
 >[[Campaigns#Jadebreakers Circles|Circles]] campaign, including [[Sir Gordon|Gordon]] (1), [[Valeira|Val]] (20), [[Shzorzy]] (67), and [[Beirgit]] (46); and possibly [[Grokk]] (38), [[Treyl D'Jzari]] (x) and [[Ashe]] (x).
 >[[Jade the Just]]'s de facto direct rule of [[Philosophia]] ends.
 >The wereforged programme unravels.
->Bande Aparte leaves yet again.
+>Bande Aparte leaves Philosophia.
 >
 >1267 ADc
 >==[[Campaigns#Winters of Vön - A Land out of Time|Winters of Vön]] campaign?==
 >
 >1271 ADc
->Magnus Strike tours the Rubyfirth bay whilst writing his thesis.
+>Magnus Strike covertly tours the Rubyfirth Bay whilst writing his thesis, investigating the oddly active [[Leyline Problem]] of the area.
 > 
 >1272 ADc
 >Chaucer is transferred to [[Veridica]]%%, with his usefulness considered up, he is intended to be used as a human experiment and then disposed of if he does survive%%.
@@ -204,7 +204,7 @@
 >1273 ADc
 >[[Campaigns#Bishop's Disciples Call of the Cardinals|Call of the Cardinals]] oneshot, including [[Louen Leonceur|Louen]] (24), [[Tricky]] (x), [[Nimbus]] (x) and [[Rex Stormwind|Rex]](x).
 >Meets their fate: [[Bishop the Peacemaker]] (88).
->[[Gen]] created.
+>[[Gen]] created, in Sergetis of Mogxa.
 > 
 >1274 ADc
 >[[Campaigns#Dawnseekers Forgotten Dawn - Underbelly of Rraka|Forgotten Dawn Rraka]] oneshot, including [[Petunia Beaumont|Petunia]] (54), [[Guy Beaumont|Guy]] (x), [[Isla]] (x) and [[Robyn]](x).
