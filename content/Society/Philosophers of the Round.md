@@ -18,5 +18,4 @@ List of known Philosophers:
 - The figurehead kobold
 - The elderly couple
 - The gnomish one
-- 
 %%
