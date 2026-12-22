@@ -82,19 +82,19 @@
 >123X ADc
 >The Adventurer Crisis is concluded. The Sanitorium appeases adventurers, mercenaries and secret societies for the time being.
 >
->1237 ADc
->[[Valentine Volmari]] born?
->
 >123X ADc
 >Famous clockwork inventor and architect of Philosophia disappears%% narrowly escaping capture by Chaucer%%.
 >The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
 >
->123X ADc
+>1232 ADc
 >A number of settlements, including Gounleish, is massacred and destroyed in the [[False Rebellion]]. 
 >The nearby manor-village of Tuliziah takes in refugees and grows in Gounleish' place.
 >The Cliffclaw family head is publicly executed for planning a rebellion, his son imprisoned indefinitely. Rest of the family essentially scatters to avoid further persecution.
 >The Sanitorium takes on a harder line against dissent. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
 >The Knights of the Round become increasingly powerful, referred to as the real authority of the realm.
+>
+>1237 ADc
+>[[Valentine Volmari]] born()
 >
 >1245 ADc
 >[[Gator Grippli]] (and possibly [[Schnappi]]) born in Veducia.
@@ -157,7 +157,7 @@
 >1258 ADc
 >[[Boney]] born, in Galae.
 >[[Operation Blackout]] begins its first step, sending a shadow-fleet to [[Horiza]] with reinforcements and the orders to finalise Architrave's last wishes.
->[[Doctor Hallan Aerf|Hallan Aerf]] is assigned leader by his half-brother Architrave's orders, and formally takes over the local crusaders of Friedport when he arrives. In practice however, he is a meek leader, whom Auldwel 
+>[[Doctor Hallan Aerf|Hallan Aerf]] is assigned leader by his half-brother Architrave's orders, and formally takes over the local crusaders of Friedport when he arrives. In practice however, he is a meek leader. Auldwell slowly becomes the de facto leader.
 >
 >125X ADc
 >The Sanitorium formally allows the cultivation of Saints, provided they are not intrinsically linked to Titans, as covertly promised to adventurers during the adventurer crisis.
