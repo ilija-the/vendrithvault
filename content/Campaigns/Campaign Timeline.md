@@ -33,11 +33,11 @@
 >1086 ADc
 >[[Wick]] meets their fate, but becomes [[Undead]].
 >
->1192 ADc
->A new land, [[Horiza]], is supposedly discovered.
->
 >1193 ADc
->[[War Over Haeven]] concludes and the Age of the [[The Great Silence|Great Silence]] begins.
+>A new land, [[Horiza]], is supposedly discovered.
+>The Anti-Deist Army makes truce with [[Philosophia]] as the parties agree to avoid getting bogged down in a siege.
+>The battle over the [[Rainbow Bridge]] begins. A variety of great [[Adventurers|adventurers]] from all over the world arrive to partake
+>The [[War Over Haeven]] concludes and the Age of the [[The Great Silence|Great Silence]] begins.
 >The [[Sanitorium]] is declared and the last kobold emperor abdicates.
 >The [[Sanitine Wars]] begin.
 >
