@@ -36,14 +36,16 @@
 >1193 ADc
 >A new land, [[Horiza]], is supposedly discovered.
 >The Anti-Deist Army makes truce with [[Philosophia]] as the parties agree to avoid getting bogged down in a siege.
->The battle over the [[Rainbow Bridge]] begins. A variety of great [[Adventurers|adventurers]] from all over the world arrive to partake
+>The Battle of the [[Rainbow Bridge]] begins. A variety of great [[Adventurers|adventurers]] from all over the world arrive to partake.
 >The [[War Over Haeven]] concludes and the Age of the [[The Great Silence|Great Silence]] begins.
->The [[Sanitorium]] is declared and the last kobold emperor abdicates.
->The [[Sanitine Wars]] begin.
+>
+>1294 ADc
+>The [[Sanitorium]] is formed,  the last kobold emperor abdicates, and the Principalities of Mogxa is declared under the Round Table's rule.
+>The [[Sanitine Wars]] begin as the Sanitorium consolidates its grasp over the [[Mogxan Empire]] it has claimed.
 >
 >1199 ADc
 >[[Shzorzy]] born.
->The [[Eternal Crusade]] is proclaimed in [[Kallea]].
+>After much unease and agitation in the highly religious Canath, the [[Eternal Crusade]] is proclaimed in [[Kallea]]. The Crusaders begin to take form as a movement.
 >
 >1203 ADc
 >[[Chatwood]] born.
@@ -52,11 +54,11 @@
 >[[Mink Nimble|Mink]] born, in [[Galae]].
 > 
 >1219 ADc
->[[Petunia Beaumont]] born.
->[[Chaucer]] born.
+>[[Petunia Beaumont]] born, in [[Talvas]].
+>[[Chaucer]] born, in Mogxa.
 > 
 >1220 ADc
->[[Beirgit]] born.
+>[[Beirgit]] born, in Philosophia.
 > 
 >1222 ADc
 >[[Bande Aparte]] born, in a deeply rural [[Canath|Canathi]] village.
