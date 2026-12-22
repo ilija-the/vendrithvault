@@ -68,33 +68,25 @@
 > 
 >1231 ADc
 >[[Treyl D'Jzari]] born.
-> 
->123X ADc
 >The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart. 
 >
 >1232 ADc
 >[[Nduwa]] born, in Nagonkor.
+>A number of settlements, including Gounleish, is massacred and destroyed in the [[False Rebellion]]. 
+>The nearby manor-village of Tuliziah takes in refugees and grows in Gounleish' place.
+>The [[House Cliffclaw|Cliffclaw Family]] head is publicly executed for planning a rebellion, his son imprisoned indefinitely, and one of his young grandsons taken into the care of the Sanitorium Estate. Rest of the family scatters to avoid further persecution.
+>The Sanitorium takes on a harder line against dissent. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
+>The Knights of the Round become increasingly powerful, referred to as the real authority of the realm.
 >
 >1233 ADc
 >[[Punk Weight]] born.
 >[[Saint Karvi Massiri|Karvi Massiri]] born, outside of Singsong.
->
->123X ADc
 >The Adventurer Crisis is concluded. The Sanitorium appeases adventurers, mercenaries and secret societies for the time being.
->
->123X ADc
->Famous clockwork inventor and architect of Philosophia disappears%% narrowly escaping capture by Chaucer%%.
+>Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture by Chaucer%%.
 >The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
 >
->1232 ADc
->A number of settlements, including Gounleish, is massacred and destroyed in the [[False Rebellion]]. 
->The nearby manor-village of Tuliziah takes in refugees and grows in Gounleish' place.
->The Cliffclaw family head is publicly executed for planning a rebellion, his son imprisoned indefinitely. Rest of the family essentially scatters to avoid further persecution.
->The Sanitorium takes on a harder line against dissent. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
->The Knights of the Round become increasingly powerful, referred to as the real authority of the realm.
->
 >1237 ADc
->[[Valentine Volmari]] born()
+>[[Valentine Volmari]] born(?).
 >
 >1245 ADc
 >[[Gator Grippli]] (and possibly [[Schnappi]]) born in Veducia.
