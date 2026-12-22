@@ -5,6 +5,6 @@ tags:
   - places/horiza/friedport
 ---
 [[Friedport]]
-[[Landcrab Plot]]
+[[Landcrab Rebellion]]
 
 

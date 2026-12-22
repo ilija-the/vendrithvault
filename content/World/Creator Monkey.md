@@ -7,6 +7,7 @@ aliases:
   - Lively Creator
   - The Monkey
   - The Painter
+  - Painter Monkey
 ---
 > [!important] WIP!
 > Subject to changes. Arcane and Occult themes.

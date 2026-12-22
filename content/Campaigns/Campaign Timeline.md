@@ -110,7 +110,7 @@
 >[[Roslyn Chatkur]] born, in Singsong.
 >
 >124X ADc
->[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulli]] (23), and [[Seppo Ilmaren]] (unknown).
+>[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulii]] (23), and [[Seppo Ilmaren]] (unknown).
 >
 >124X/125X ADc
 >The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.

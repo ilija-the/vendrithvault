@@ -2,6 +2,6 @@ A rather poor and unorganised yet dedicated and extreme faction of [[Crusaders]]
 
 ![[DesecratorCrusader.png]]
 
-Worked with the [[Blackout Crusaders]] towards the [[Landcrab Plot]].
+Worked with the [[Blackout Crusaders]] towards the [[Landcrab Rebellion]].
 
 ![[New_Desecrator_Alt.png]]

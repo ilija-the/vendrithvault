@@ -16,7 +16,7 @@ Captain Damia was a [[Ysoki]] of eastern [[Mogxa]] origin, which migrated to and
 
 ![[Damia_DrinkOfPower_1.0.png]]
 
-During her later life, she would (surprisingly) entrust much of importance to a relatively new recruit in the Patrollers - [[Captain Dobi]]. Some suspect this is because Damia no longer trusted her own force, and/or that Dobi reminded her of her younger self. Dobi would go on to play an important role in the reforms to Friedport following the conclusion of the [[Landcrab Plot]] and ousting of Kiam Lockneed.
+During her later life, she would (surprisingly) entrust much of importance to a relatively new recruit in the Patrollers - [[Captain Dobi]]. Some suspect this is because Damia no longer trusted her own force, and/or that Dobi reminded her of her younger self. Dobi would go on to play an important role in the reforms to Friedport following the conclusion of the [[Landcrab Rebellion]] and ousting of Kiam Lockneed.
 
 Captain Damia lost her life during the landcrab rebellion and golem attacks on Friedport.
 
