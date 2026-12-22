@@ -147,9 +147,7 @@
 >Bande Aparte is almost killed after investigating [[General Architrave|Architrave]], disappears.
 >
 >1257 ADc
->Bande Aparte attempts a heist for the [[Vestitur]] in [[Kallea]], fails.
->[[Auldwell Fareawel|Perckle d'Rits]], the supposed buyer, had betrayed Bande Aparte.
->Bande Aparte's temporary comrade [[Goldsheen]] is killed for it, he flees alive.
+>Bande Aparte attempts a heist for the [[Vestitur]] in [[Kallea]], but fails. [[Auldwell Fareawel|Perckle d'Rits]], the supposed buyer, had betrayed Bande Aparte. Bande Aparte's temporary comrade [[Goldsheen]] is killed for it, but BA manages to flee alive.
 > 
 >1258 ADc
 >[[Boney]] born, in Galae.
