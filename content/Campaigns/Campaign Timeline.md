@@ -96,11 +96,10 @@
 >The Sanitorium takes on a harder line against dissent. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
 >The Knights of the Round become increasingly powerful, referred to as the real authority of the realm.
 >
->%%At latest 1246 ADc
->Karvi's grandfather, a beloved Knight of the Round, dies.
-> %%
 >1245 ADc
 >[[Gator Grippli]] (and possibly [[Schnappi]]) born in Veducia.
+>%% Karvi's grandfather, Sir Massiri, a beloved Knight of the Round, dies. %%
+>[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulii]] (23), and [[Seppo Ilmaren]] (unknown).
 >
 >1246 ADc
 >[[Valeira]] born in Philosophia.
@@ -108,12 +107,6 @@
 >1248 ADc
 >[[Kholek]] born.
 >[[Roslyn Chatkur]] born, in Singsong.
->
->124X ADc
->[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulii]] (23), and [[Seppo Ilmaren]] (unknown).
->
->124X/125X ADc
->The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.
 >
 >%%1248 ADc
 >A ship carrying the Crusaders [[Doctor Hallan Aerf|Hallan]], [[Auldwell Fareawel|Auldwell]], and the [[The Architect (Friedport)|Architect Twins]], as well as [[Saint Karvi Massiri|The Scurvymaster]], sails for Horiza.
@@ -127,6 +120,9 @@
 >The [[Espionage Crisis]] leads to the [[March of the Roses]].
 >Bande Aparte makes a name for himself helping capture [[Chaucer]].
 >[[Chatwood]] transports the captured Chaucer to [[Veridica]].
+>
+>124X/125X ADc
+>The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.
 >
 >124X/125X ADc
 >Sanitorium influence over the [[Horizan Guild Association|HGA]] rises, Crusaders begin falling out with them.
@@ -162,6 +158,7 @@
 > 
 >1258 ADc
 >[[Boney]] born, in Galae.
+>
 >
 >125X ADc
 >The Sanitorium formally allows the cultivation of Saints, provided they are not intrinsically linked to Titans, as covertly promised to adventurers during the adventurer crisis.
