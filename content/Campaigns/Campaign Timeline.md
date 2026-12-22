@@ -62,7 +62,7 @@
 > 
 >1222 ADc
 >[[Bande Aparte]] born, in a deeply rural [[Canath|Canathi]] village.
->[[Lavender Dulii]] born.
+>[[Lavender Dulii]] born, in Mogxa.
 >
 >1226 ADc
 >[[Victory Cliffclaw]] born, in western imperial [[Mogxa]].
@@ -71,10 +71,10 @@
 >The Sanitorium is considered mighty at the time, but in hindsight this period is called the Paper Tiger Period.
 > 
 >1228 ADc
->[[Grokk]] born.
+>[[Grokk]] born, in Philosophia.
 > 
 >1231 ADc
->[[Treyl D'Jzari]] born.
+>[[Treyl D'Jzari]] born, in Philosophia.
 >The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart. 
 >
 >1232 ADc
@@ -86,32 +86,32 @@
 >The Knights of the Round become increasingly powerful, referred to as the real authority of the realm.
 >
 >1233 ADc
->[[Punk Weight]] born.
+>[[Punk Weight]] born, in Philosophia.
 >[[Saint Karvi Massiri|Karvi Massiri]] born, outside of Singsong.
 >The Adventurer Crisis is concluded. The Sanitorium outwardly appeases adventurers, mercenaries and secret societies for the time being.
 >Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture by Chaucer%%.
 >The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
 >
 >1237 ADc
->[[Valentine Volmari]] born(?).
+>[[Valentine Volmari]] steps out of the mist, in Ferweth (or not?).
 >
 >1245 ADc
->[[Gator Grippli]] (and possibly [[Schnappi]]) born in Veducia.
+>[[Gator Grippli]] (and possibly [[Schnappi]]) born, in Veducia.
 >%% Karvi's grandfather, Sir Massiri, a beloved Knight of the Round, dies. %%
 >[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulii]] (23), and [[Seppo Ilmaren]] (unknown).
 >
 >1246 ADc
->[[Valeira]] born in Philosophia.
+>[[Valeira]] born, in Philosophia.
 > 
 >1248 ADc
->[[Kholek]] born.
+>[[Kholek]] born, in Mogxa.
 >[[Roslyn Chatkur]] born, in Singsong.
 >
 >1248 ADc
 >A ship carrying the Crusaders [[Doctor Hallan Aerf|Hallan]], [[Auldwell Fareawel|Auldwell]], and the [[The Architect (Friedport)|Architect Twins]], as well as [[Saint Karvi Massiri|The Scurvymaster]], sails for Horiza.
 >
 >1249 ADc
->[[Louen Leonceur]] born.
+>[[Louen Leonceur]] born, on a [[Vilhun|Vilhi]] ship.
 >[[Minky]] born.
 >[[Cantro]] born.
 >The [[Espionage Crisis]] leads to the [[March of the Roses]].
@@ -125,13 +125,13 @@
 >Sanitorium influence over the [[Horizan Guild Association|HGA]] rises, Crusaders begin falling out with them.
 >
 >1250 ADc
->[[Cardinal Rackawn]] born.
+>[[Cardinal Rackawn]] born, in Horiza.
 >[[Ergruff Ward]] born, in Vilhun, found and taken in by [[Chatwood]].
 >[[Kai]] born.
 > 
 >1251 ADc
->[[Magnus Strike]] born.
->[[Twist]] incarnated.
+>[[Magnus Strike]] born, in Philosophia.
+>[[Twist]] incarnated, in a Canathi village.
 >Crusaders begin a boycoy of the [[Horizan Guild Association|HGA]].
 >[[Jed]] is surprise-invaded by Crusaders. They captured large parts, but failed to capture the capital of Jedaia. Control of the island is now split.
 > 
@@ -140,6 +140,7 @@
 >[[Monlan Qiproth]] born.
 >==[[Campaigns#Galaen Wilds|Galaen Wilds]] campaign?==
 >Bande Aparte leads and wins a siege in the [[March of the Corpse Flowers]].
+>Ashur is found as an orphaned baby on the battlefield, taken in by 
 > 
 >1253 ADc
 >[[Pike]] born.
