@@ -108,10 +108,8 @@
 >[[Kholek]] born.
 >[[Roslyn Chatkur]] born, in Singsong.
 >
->%%1248 ADc
+>1248 ADc
 >A ship carrying the Crusaders [[Doctor Hallan Aerf|Hallan]], [[Auldwell Fareawel|Auldwell]], and the [[The Architect (Friedport)|Architect Twins]], as well as [[Saint Karvi Massiri|The Scurvymaster]], sails for Horiza.
->Wait this is actually a plothole? Hallan being sent needs to happen after Bande Aparte flees Architrave? Hmmm I think there's a solution/reason for this in my notes but I'd need to investigate. In the meanwhile I can assume these guys arrived first, and then the whole plan for Operation Blackout, and the reinforcements to make it happen, came in 1258?
->%%
 >
 >1249 ADc
 >[[Louen Leonceur]] born.
@@ -158,7 +156,8 @@
 > 
 >1258 ADc
 >[[Boney]] born, in Galae.
->
+>[[Operation Blackout]] begins its first step, sending a shadow-fleet to [[Horiza]] with reinforcements and the orders to finalise Architrave's last wishes.
+>[[Doctor Hallan Aerf|Hallan Aerf]] is assigned leader by his half-brother Architrave's orders, and formally takes over the local crusaders of Friedport when he arrives. In practice however, he is a meek leader, whom Auldwel 
 >
 >125X ADc
 >The Sanitorium formally allows the cultivation of Saints, provided they are not intrinsically linked to Titans, as covertly promised to adventurers during the adventurer crisis.
