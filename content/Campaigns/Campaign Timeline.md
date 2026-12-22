@@ -47,9 +47,9 @@
 >
 >1203 ADc
 >[[Chatwood]] born.
->.
+>
 >1218 ADc
->[[Mink Nimble]] born in 
+>[[Mink Nimble|Mink]] born, in [[Galae]].
 > 
 >1219 ADc
 >[[Petunia Beaumont]] born.
@@ -59,9 +59,11 @@
 >[[Beirgit]] born.
 > 
 >1222 ADc
->[[Bande Aparte]] born.
+>[[Bande Aparte]] born, in a deeply rural [[Canath|Canathi]] village.
+>[[Lavender Dulii]] born.
 >
 >1226 ADc
+>[[Victory Cliffclaw]] born, in western imperial [[Mogxa]].
 >The Sanitine Wars are considered over, with the Sanitorium having come out as a worthy successor state to the Mogxan Empires.
 >A publicly attenable Roundtable initiation ceremony functions like a crowning ceremony for the new empire.
 >The Sanitorium is considered mighty at the time, but in hindsight this period is called the Paper Tiger Period.
