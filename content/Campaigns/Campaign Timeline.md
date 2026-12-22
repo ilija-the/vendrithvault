@@ -109,7 +109,7 @@
 >[[Cantro]] born.
 >The [[Espionage Crisis]] leads to the [[March of the Roses]].
 >Bande Aparte makes a name for himself helping capture [[Chaucer]].
->[[Chatwood]] transports the captured Chaucer to [[Veridica]].
+>[[Chatwood]] transports the captured Chaucer to a series of secret jail sites whilst attempting to extract information out of him.
 >
 >125X ADc
 >The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.
@@ -186,6 +186,7 @@
 >Magnus Strike tours the Rubyfirth bay whilst writing his thesis.
 > 
 >1272 ADc
+>Chaucer is transferred to [[Veridica]]%%, with his usefulness considered up, he is intended to be used as a human experiment and then disposed of if he does survive%%.
 >[[Campaigns#Fools of Veridica Fool Me Once|Fool Me Once]] oneshot, including [[Gourdon]] (x), [[Lieutenant]] (x), [[Ergruff Ward]] (22), and [[Wick]] (200).
 >Meets their fate: [[Gourdon]] (x), [[Lieutenant]] (x).
 >The cult town of [[Veridica]] disappears.
