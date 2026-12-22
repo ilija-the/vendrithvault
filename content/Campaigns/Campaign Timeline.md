@@ -18,8 +18,8 @@
 >[[House Dulii|Secret House of Dulii]] is born.
 > 
 >796 ADc
->[[Resting Crown|God-King Idur]] abdicates the throne, the empire immediately fragments, albeit in a rather peaceful manner.
->Period of increasing competition between successor states in Mogxa, known as Mogxan Interregnum begins.
+>[[Resting Crown|God-King Idur]] abdicates the throne, the empire immediately fragments, albeit in a rather peaceful manner. The [[Mogxan Princes|Princes]] of Mogxa carve out their own realms, some tracing from before Idur, some directly from his entourage as trusted generals and friends.
+>A period of increasing competition between successor states in Mogxa, known as the Mogxan Interregnum, begins.
 > 
 >856 ADc
 >Mogxan interregnum ends, [[Western Kobold Dynasty]] established as emperor.
@@ -31,7 +31,7 @@
 >[[Bishop the Peacemaker]] is born.
 >
 >1086 ADc
->[[Wick]] meets their fate but becomes [[Undead]].
+>[[Wick]] meets their fate, but becomes [[Undead]].
 >
 >1192 ADc
 >A new land, [[Horiza]], is supposedly discovered.
