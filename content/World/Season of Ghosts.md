@@ -1,0 +1,5 @@
+The season of ghosts is a specific phenomena primarily observed in [[Vilhun]], where large overcast skies, storms, and windstorms take on paranormal properties. One of the main traits of a season of ghost storm, is the increased spiritual and monstrous activity above ground, as all matter of animals and beasts, alongside undead, ghosts, and all matter of other supernatural beings, are compelled to roam the outside in search of prey or to, seemingly, play pray instead of finding shelter.
+
+This sort of activity is most often observed in [[Vilhun]], with each strong storm risking being a season of ghosts. But scholars argue this may also be happening in [[Longdawn]], perpetually.
+
+No one knows the reasons why such storms exist, but it is often associated with astronomical events (e.g. [[Eyes of Ire]]) and [[Disasters of the Silence]].
