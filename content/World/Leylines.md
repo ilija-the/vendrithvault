@@ -14,7 +14,7 @@ Leylines are natural channels through which magical energies of the world tend t
 
 [[Philosophia]] is famously founded on leylines and their use. The [[Pactlaw]] of the city is a sort of set of rules the city's founders engineered the leylines to magically enforce. The megacity is still a centre of interest in and research of leylines.
 
-Since the [[The Great Silence|Great Silence]], some [[Crusader Sects]] following [[Utopian Theory]] have attempted to understand and use leylines to reach [[Utiopia]], the plane the [[Titans]] are speculated to have gone to.
+Since the [[The Great Silence|Great Silence]], some [[Crusader Sects]] following [[Utopian Theory]] have attempted to understand and use leylines to reach [[Utopia]], the plane the [[Titans]] are speculated to have gone to.
 
 In more recent history, many researchers claim the Leylines have behaved eratically, shifted courses, and sometimes even appeared and disappeared. This has been dubbed the [[Leyline Problem]].
 
