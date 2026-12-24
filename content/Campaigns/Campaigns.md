@@ -26,7 +26,7 @@ Road to Longdawn follows a set of travellers all trying to reach the titular Lon
 #campaigns/hunts-of-vilhun
 **Setting:** [[Isle of Flod|Flod]], around 1272 ADc.
 
-A set of symbolic agents of the Sultanate of Vilhun are sent to the unstable and coveted island of Flod, officially to attempt to restore order. What possibilities or death awaits is uncertain.
+A set of [[Regent's Legation|symbolic agents]] of the Sultanate of Vilhun are sent to the unstable and coveted island of Flod, officially to attempt to restore order. What possibilities or death awaits is uncertain.
 
 > 🎵 [Theme of Impending War](https://youtu.be/pzqtLZ23S5Q)
 

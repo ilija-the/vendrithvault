@@ -3,6 +3,7 @@ aliases:
   - Vilhun Campaign
 tags:
   - campaigns/hunts-of-vilhun
+Timeline: 1272 Adc
 ---
 The envoys haven't yet arrived and have already experienced the reality of the war-torn island. Harassed by privateers and ending up in a besieged city, their work have only just begun. ([[#Session 1]]) Docking to port, they are met with a fire to put out, as they watch lizardfolk mercenaries flee the guards and dive into the waters. ([[#Session 2]])
 
