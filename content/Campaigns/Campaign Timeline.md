@@ -14,12 +14,12 @@
 >The Great Conqueror [[Resting Crown|Idur]] conquers [[Mogxa]] from the Eastern Kobold Dynasty, forming the first realm spanning [[Iduria|Canath-Mogxa]].
 > 
 >7XX ADc
->An elf awakens in the Zardoban Desert.
->Secret House of Dulli is born.
+>[[Ophelia-Quintilia Dulii]] awakens in the Zardoban Desert.
+>[[House Dulii|Secret House of Dulii]] is born.
 > 
 >796 ADc
->[[Resting Crown|God-King Idur]] abdicates the throne, the empire immediately fragments.
->Period of competition known as Mogxan Interregnum begins.
+>[[Resting Crown|God-King Idur]] abdicates the throne, the empire immediately fragments, albeit in a rather peaceful manner. The [[Mogxan Princes|Princes]] of Mogxa carve out their own realms, some tracing from before Idur, some directly from his entourage as trusted generals and friends.
+>A period of increasing competition between successor states in Mogxa, known as the Mogxan Interregnum, begins.
 > 
 >856 ADc
 >Mogxan interregnum ends, [[Western Kobold Dynasty]] established as emperor.
@@ -31,137 +31,131 @@
 >[[Bishop the Peacemaker]] is born.
 >
 >1086 ADc
->[[Wick]] meets their fate but becomes [[Undead]].
->
->1192 ADc
->A new land, [[Horiza]], is supposedly discovered.
+>[[Wick]] meets their fate, but becomes [[Undead]].
 >
 >1193 ADc
->[[War Over Haeven]] concludes and the Age of the [[The Great Silence|Great Silence]] begins.
->The [[Sanitorium]] is declared and the last kobold emperor abdicates.
->The [[Sanitine Wars]] begin.
+>A new land, [[Horiza]], is supposedly discovered.
+>The Anti-Deist Army makes truce with [[Philosophia]] as the parties agree to avoid getting bogged down in a siege.
+>The Battle of the [[Rainbow Bridge]] begins. A variety of great [[Adventurers|adventurers]] from all over the world arrive to partake.
+>The [[War Over Haeven]] concludes and the Age of the [[The Great Silence|Great Silence]] begins.
+>
+>1294 ADc
+>The [[Sanitorium]] is formed,  the last kobold emperor abdicates, and the Principalities of Mogxa is declared under the Round Table's rule.
+>The [[Sanitine Wars]] begin as the Sanitorium consolidates its grasp over the [[Mogxan Empire]] it has claimed.
 >
 >1199 ADc
 >[[Shzorzy]] born.
->The [[Eternal Crusade]] is proclaimed in [[Kallea]].
+>After much unease and agitation in the highly religious Canath, the [[Eternal Crusade]] is proclaimed in [[Kallea]]. The Crusaders begin to take form as a movement.
 >
 >1203 ADc
 >[[Chatwood]] born.
+>
+>1218 ADc
+>[[Mink Nimble|Mink]] born, in [[Galae]].
 > 
 >1219 ADc
->[[Petunia Beaumont]] born.
->[[Chaucer]] born.
+>[[Petunia Beaumont]] born, in [[Talvas]].
+>[[Chaucer]] born, in Mogxa.
 > 
 >1220 ADc
->[[Beirgit]] born.
+>[[Beirgit]] born, in Philosophia.
 > 
 >1222 ADc
->[[Bande Aparte]] born.
-> 
->1228 ADc
->[[Grokk]] born.
+>[[Bande Aparte]] born, in a deeply rural [[Canath|Canathi]] village.
+>[[Lavender Dulii]] born, in Mogxa.
 >
->122X ADc
+>1226 ADc
+>[[Victory Cliffclaw]] born, in western imperial [[Mogxa]].
 >The Sanitine Wars are considered over, with the Sanitorium having come out as a worthy successor state to the Mogxan Empires.
 >A publicly attenable Roundtable initiation ceremony functions like a crowning ceremony for the new empire.
 >The Sanitorium is considered mighty at the time, but in hindsight this period is called the Paper Tiger Period.
 > 
->1231 ADc
->[[Treyl D'Jzari]] born.
+>1228 ADc
+>[[Grokk]] born, in Philosophia.
 > 
->123X ADc
+>1231 ADc
+>[[Treyl D'Jzari]] born, in Philosophia.
 >The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart. 
 >
 >1232 ADc
 >[[Nduwa]] born, in Nagonkor.
->
->1233 ADc
->[[Punk Weight]] born.
->[[Saint Karvi Massiri|Karvi Massiri]] born, outside of Singsong.
->
->123X ADc
->The Adventurer Crisis is concluded. The Sanitorium appeases adventurers, mercenaries and secret societies for the time being.
->
->1237 ADc
->[[Valentine Volmari]] born?
->
->123X ADc
->Famous clockwork inventor and architect of Philosophia disappears%% narrowly escaping capture by Chaucer%%.
->The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
->
->123X ADc
 >A number of settlements, including Gounleish, is massacred and destroyed in the [[False Rebellion]]. 
 >The nearby manor-village of Tuliziah takes in refugees and grows in Gounleish' place.
->The Cliffclaw family head is publicly executed for planning a rebellion, his son imprisoned indefinitely. Rest of the family essentially scatters to avoid further persecution.
->The Sanitorium takes on a harder line against dissent. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
+>The [[House Cliffclaw|Cliffclaw Family]] head is publicly executed for planning a rebellion, his son imprisoned indefinitely, and one of his young grandsons taken into the care of the Sanitorium Estate. Rest of the family scatters to avoid further persecution.
+>The Sanitorium takes on a harder line against dissent behind the scenes. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
 >The Knights of the Round become increasingly powerful, referred to as the real authority of the realm.
 >
->%%At latest 1246 ADc
->Karvi's grandfather, a beloved Knight of the Round, dies.
-> %%
+>1233 ADc
+>[[Punk Weight]] born, in Philosophia.
+>[[Saint Karvi Massiri|Karvi Massiri]] born, outside of Singsong.
+>The Adventurer Crisis is concluded. The Sanitorium outwardly appeases adventurers, mercenaries and secret societies for the time being.
+>Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture by Chaucer%%.
+>The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
+>
+>1237 ADc
+>[[Valentine Volmari]] steps out of the mist, in Ferweth (or not?).
+>
 >1245 ADc
->[[Gator Grippli]] (and possibly [[Schnappi]]) born in Veducia.
->
->1246 ADc
->[[Valeira]] born in Philosophia.
-> 
->1248 ADc
->[[Kholek]] born.
->[[Roslyn Chatkur]] born, in Singsong.
->
->124X ADc
+>[[Gator Grippli]] (and possibly [[Schnappi]]) born, in Veducia.
+>%% Karvi's grandfather, Sir Massiri, a beloved Knight of the Round, dies. %%
 >[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulii]] (23), and [[Seppo Ilmaren]] (unknown).
 >
->124X/125X ADc
->The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.
+>1246 ADc
+>[[Valeira]] born, in Philosophia.
+> 
+>1248 ADc
+>[[Kholek]] born, in Mogxa.
+>[[Roslyn Chatkur]] born, in Singsong.
 >
->%%1248 ADc
+>1248 ADc
 >A ship carrying the Crusaders [[Doctor Hallan Aerf|Hallan]], [[Auldwell Fareawel|Auldwell]], and the [[The Architect (Friedport)|Architect Twins]], as well as [[Saint Karvi Massiri|The Scurvymaster]], sails for Horiza.
->Wait this is actually a plothole? Hallan being sent needs to happen after Bande Aparte flees Architrave? Hmmm I think there's a solution/reason for this in my notes but I'd need to investigate. In the meanwhile I can assume these guys arrived first, and then the whole plan for Operation Blackout, and the reinforcements to make it happen, came in 1258?
->%%
 >
 >1249 ADc
->[[Louen Leonceur]] born.
+>[[Louen Leonceur]] born, on a [[Vilhun|Vilhi]] ship.
 >[[Minky]] born.
 >[[Cantro]] born.
 >The [[Espionage Crisis]] leads to the [[March of the Roses]].
 >Bande Aparte makes a name for himself helping capture [[Chaucer]].
->[[Chatwood]] transports the captured Chaucer to [[Veridica]].
+>[[Chatwood]] transports the captured Chaucer to a series of secret jail sites whilst attempting to extract information out of him.
 >
->124X/125X ADc
+>125X ADc
+>The Round Table is reshuffled, and the Knights are reined in. The new Philosophers develop a more popular line.
+>
+>125X ADc
 >Sanitorium influence over the [[Horizan Guild Association|HGA]] rises, Crusaders begin falling out with them.
 >
 >1250 ADc
->[[Cardinal Rackawn]] born.
+>[[Cardinal Rackawn]] born, in Horiza.
 >[[Ergruff Ward]] born, in Vilhun, found and taken in by [[Chatwood]].
 >[[Kai]] born.
 > 
 >1251 ADc
->[[Magnus Strike]] born.
->[[Twist]] incarnated.
+>[[Magnus Strike]] born, in Philosophia.
+>[[Twist]] incarnated, in a Canathi village.
 >Crusaders begin a boycoy of the [[Horizan Guild Association|HGA]].
 >[[Jed]] is surprise-invaded by Crusaders. They captured large parts, but failed to capture the capital of Jedaia. Control of the island is now split.
 > 
 >1252 ADc
->[[Ashur Holdok]] born, in Galae.
+>[[Ashur Holdok|Ashur]] born, in Galae.
 >[[Monlan Qiproth]] born.
 >==[[Campaigns#Galaen Wilds|Galaen Wilds]] campaign?==
 >Bande Aparte leads and wins a siege in the [[March of the Corpse Flowers]].
+>Ashur is found as an orphaned baby on the battlefield, taken in by [[Borgrumm Holdok]]. 
 > 
 >1253 ADc
->[[Pike]] born.
+>[[Pike]] born, in Horiza.
 >
 >1255 ADc
 >[[Sheppie]] hatched, in Galae.
 >Bande Aparte is almost killed after investigating [[General Architrave|Architrave]], disappears.
 >
 >1257 ADc
->Bande Aparte attempts a heist for the [[Vestitur]] in [[Kallea]], fails.
->[[Auldwell Fareawel|Perckle d'Rits]], the supposed buyer, had betrayed Bande Aparte.
->Bande Aparte's temporary comrade [[Goldsheen]] is killed for it, he flees alive.
+>Bande Aparte attempts a heist for the [[Vestitur]] in [[Kallea]], but fails. [[Auldwell Fareawel|Perckle d'Rits]], the supposed buyer, had betrayed Bande Aparte. Bande Aparte's temporary comrade [[Goldsheen]] is killed for it, but BA manages to flee alive.
 > 
 >1258 ADc
 >[[Boney]] born, in Galae.
+>[[Operation Blackout]] begins its first step, sending a shadow-fleet to [[Horiza]] with reinforcements and the orders to finalise Architrave's last wishes.
+>[[Doctor Hallan Aerf|Hallan Aerf]] is assigned leader by his half-brother Architrave's orders, and formally takes over the local crusaders of Friedport when he arrives. In practice however, he is a meek leader. Auldwell slowly becomes the de facto leader.
 >
 >125X ADc
 >The Sanitorium formally allows the cultivation of Saints, provided they are not intrinsically linked to Titans, as covertly promised to adventurers during the adventurer crisis.
@@ -178,7 +172,7 @@
 > 
 >1263 ADc
 >[[Wereforged]] project begins.
->[[Sir Gordon|Gordon]] created as [[Wereforged|wereforged]].
+>[[Sir Gordon|Gordon]] created as [[Wereforged|wereforged]], in Philosophia.
 >
 >126X ADc
 >The Peacemakers are ousted from any prominent position of power and disassembled.
@@ -189,15 +183,16 @@
 >[[Campaigns#Jadebreakers Circles|Circles]] campaign, including [[Sir Gordon|Gordon]] (1), [[Valeira|Val]] (20), [[Shzorzy]] (67), and [[Beirgit]] (46); and possibly [[Grokk]] (38), [[Treyl D'Jzari]] (x) and [[Ashe]] (x).
 >[[Jade the Just]]'s de facto direct rule of [[Philosophia]] ends.
 >The wereforged programme unravels.
->Bande Aparte leaves yet again.
+>Bande Aparte leaves Philosophia.
 >
 >1267 ADc
 >==[[Campaigns#Winters of Vön - A Land out of Time|Winters of Vön]] campaign?==
 >
 >1271 ADc
->Magnus Strike tours the Rubyfirth bay whilst writing his thesis.
+>Magnus Strike covertly tours the Rubyfirth Bay whilst writing his thesis, investigating the oddly active [[Leyline Problem]] of the area.
 > 
 >1272 ADc
+>Chaucer is transferred to [[Veridica]]%%, with his usefulness considered up, he is intended to be used as a human experiment and then disposed of if he does survive%%.
 >[[Campaigns#Fools of Veridica Fool Me Once|Fool Me Once]] oneshot, including [[Gourdon]] (x), [[Lieutenant]] (x), [[Ergruff Ward]] (22), and [[Wick]] (200).
 >Meets their fate: [[Gourdon]] (x), [[Lieutenant]] (x).
 >The cult town of [[Veridica]] disappears.
@@ -209,7 +204,7 @@
 >1273 ADc
 >[[Campaigns#Bishop's Disciples Call of the Cardinals|Call of the Cardinals]] oneshot, including [[Louen Leonceur|Louen]] (24), [[Tricky]] (x), [[Nimbus]] (x) and [[Rex Stormwind|Rex]](x).
 >Meets their fate: [[Bishop the Peacemaker]] (88).
->[[Gen]] created.
+>[[Gen]] created, in Sergetis of Mogxa.
 > 
 >1274 ADc
 >[[Campaigns#Dawnseekers Forgotten Dawn - Underbelly of Rraka|Forgotten Dawn Rraka]] oneshot, including [[Petunia Beaumont|Petunia]] (54), [[Guy Beaumont|Guy]] (x), [[Isla]] (x) and [[Robyn]](x).
