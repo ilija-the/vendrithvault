@@ -162,14 +162,15 @@ Mainly Skill Feats, a number of which could do with some loving to actually be u
 - **Rushed Setup.** Prerequisite Master in Crafting, level 7 skill feat. You have learned to setup crafting jobs with ease. Your setup time for items is 1 day, or 4 hours with a formula (allowing you to do so during an adventuring day if you have access to your tools and materials). You can choose to increase the Craft DC by +5 to rush even faster, doing the setup in only 4 hours normally, or 2 hours with a formula. If you're Legendary in Crafting, you can increase the DC by +10 to do the setup in 2 hours normally, or 1 hour with the formula. 
   When you increase the Craft DC by rushing a permanent item, you have to succeed a DC 5 flat check (DC 10 for the legendary rush) or the item gains a quirk.
 - **Chocolatery.** Level 1, requires Crafting. Allows making facsimiles of other items out of chocolate, can be used to deceive others, whom have to roll against your Crafting DC instead of Deception.
+> The following two feats were used on a Mine-Laying version of an Alchemist. They require the Chemical Poliorcetica subclass from Alchemists+.
 - **Wired Bomb.** 
   Rare level 2 alchemist class feat, additive trait. 
-  Requires Chemical Poliorcetica (Alchemists+).
+  *Requires Chemical Poliorcetica (Alchemists+).*
   When you place or attach a bomb instead of Striking with it, you can arm it with a manual detonation method. Designate a trigger. The bomb no longer detonates from a creature moving through its space or using an action with a manipulate trait on it. If the trigger you designated occurs before the start of your next turn, you can detonate the bomb as a reaction. 
   If a creature was in the bombs space while activated, it takes damage as if you had made a successful Strike with the bomb. Creatures in a 5-foot emanation around the space take the bombs damage with a DC 22 Basic Reflex save against your class DC
 - **This One's Got a Fuse!** 
   Rare level 6 alchemist class feat, additive 1 trait. 
-  Requires Chemical Poliorcetica (Alchemists+).
+  *Requires Chemical Poliorcetica (Alchemists+).*
   You introduce more combustible material into a bomb that takes time to reach its full saturation. The bomb doesn't explode on contact. Instead, a fuse will forcibly explode it in its space after 1 to 4 turns, decided by you when you create the bomb. You can have only one bomb affected by this feat at a time. 
   The bomb explodes in a 10-foot burst, and for each round after the first, this radius increases by 10 feet. After two rounds, it explodes in a 20-foot burst, 30-foot burst after three rounds, and 40-foot burst after four rounds. 
   Creatures in the burst take the bombs damage with a DC 22 Basic Reflex save against your class DC. Creatures within 5 feet of the bomb decrease their degree of success by one step lower. 
@@ -206,8 +207,8 @@ Mainly Skill Feats, a number of which could do with some loving to actually be u
 ![[Pasted image 20260830145217.png]]
 
 ### Rituals, Spells and other effects.
-- **Spiritual Refreshment** and **Supercharging Ritual**. Crusader sect rituals from Veridica that infuse a suitable vessel creature with leyline power, giving an unusually large number of Temporary Hit Points but threatening everyone's safety if the supercharged character loses these temporary hit points, or worse, goes down and becomes dying.
-- **Burning on Both Ends.** Here for a heroic time, not a long time. You have a +1 or +2 bonus to attack rolls, but are Doomed and have a -1 penalty to AC and saving throws. Intended for temporary characters. Can be modified for saving throw DCs, class DCs, etc.
+- **Spiritual Refreshment** and **Supercharging Ritual**. Crusader sect rituals from Veridica that infuse a suitable vessel creature with leyline power, giving an unusually large number of Temporary Hit Points, equal to one's Max HP. However, it threatens everyone's safety if the supercharged character loses these temporary hit points, as they've essentially become an unstable energy bomb.
+- **Burning on Both Ends.** Here for a heroic time, not a long time. You have a +1 or +2 bonus to attack rolls, but are Doomed and have a -1 penalty to AC and saving throws. Intended for temporary characters. Can be modified for saving throw DCs, class DCs, Quickened, etc.
 
 
 
