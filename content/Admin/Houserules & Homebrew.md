@@ -120,7 +120,7 @@ In need of finishing, testing and/or a rework.
 	- 2 Hero Points to ==get a 10+attribute+proficiency bonus result on a check?==
 	- 3 Hero Points to ==turn a critical failure or failure into a success, or a success into a critical success?==
 	- All your Hero Points to stabilise or gain 1 HP when you would gain Dying. You gain 1 Wounded. ==If you chose to gain 1 HP and the injury system is in play, take an injury?==
-	- Hero Points equal to the amount of players to get a clue or force progression somehow, up to GM's discretion. Can take many forms, including effectively taking the effects of divination like augury or even scrying. Can, and likely must, be paid collectively.
+	- Hero Points equal to the amount of players to get a useful clue or force progression somehow, as strokes of fate, up to GM's discretion. Can take many forms, including effectively taking the effects of divination like augury or even scrying, or simply having flashes of inspiration or a lucky discovery. Can, and likely must, be paid collectively.
 
 	Antiheroic Hero Point uses (you must be targeting the enemy in some way, or aiding a PC doing so):
 	- 1 Hero Point to force a target of your DC to re-roll, after you know its result.
@@ -133,7 +133,7 @@ In need of finishing, testing and/or a rework.
 	- Add a complication to a scene or the outcome of a roll, even if a success. 
 	- Give an enemy a swan song when they would go down. They move in the initiative to before the currently active creature, and stay alive and conscious despite being at 0 HP until the end of their next turn.
 - **Injuries Again!**
-  A popular concept from older Ilija DND games. Only rolled for when a PC is downed by a critical hit or critfailing a saving throw - and even then you get a saving throw (either of the type you were just forced against, Fortitude against attacks, or Reflex against other area damage). ==If the Heroic Hero Point uses are in effect, you can spend all your Hero Points to avoid taking an injury.==
+  A popular concept from older Ilija DND games. Only rolled for when a PC is downed by a critical hit or critfailing a saving throw - and even then you get a saving throw (either of the type you were just forced against, Fortitude against attacks, or Reflex against other area damage). ==If the Heroic Hero Point uses are in effect, you can spend all your Hero Points to avoid taking an injury.== These aren't meant to be highly
 - **Riskier Firearms.** 
   Firearms may be made more of a gamble to use, to increase their potential threat level and relevance as a major plot-point of the setting. They gain the Risky trait.
   [Risky] Gain an *additional damage die* as a baseline (this doesn't increase the amount you gain from striking runes, which still only add 1 extra per tier). If it has *Kickback*, it deals 2 additional damage instead of 1. If it has *Deadly* or *Fatal*, each adds 1 more damage die than usual on a critical hit. If it has *Scatter*, the damage dealt is 1 point plus 1 for every damage die. If it has *Backstabber*, its precision damage is increase by 1. As a trade-off, the weapon can always [misfire ](https://2e.aonprd.com/Rules.aspx?ID=1649), which you have to roll a DC 5 flat check for on a Critical Failure. If you have a Redpowder Weapon or a stolen Titan-Worshipper's firearm as a non-worshipper, you have to roll on a failure as well.
