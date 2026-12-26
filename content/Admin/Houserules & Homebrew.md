@@ -147,7 +147,7 @@ The homebrew 'content' we have made for Vendrith. Also includes a list of rename
 ### Subclasses and Archetypes
 - **Shrieking Frailty.** Hybrid study for the Magus, domain of [[Elianza]].
 - **Crusader Archetype.** Might be split into more specific crusader sects, but a general one might be good still. Grant access to Godpowder, Firearms crafting and maintenance, and a limited selection of firearm feats. Grant access to Cleric Spells from your deity through archetype spellcasting.
-- **Landcrab Archetype.**
+- **Landcrab Archetype.** Breath holding, ignoring difficult terrain from shallow water, landcrab armor (rickety )
 - **Good Doctor's Disciple Archetype.** From making a devil deal with the Good Doctor.
 - **Fat Tiger's Pet Archetype.** From being bound to serve the Fat Tiger's interests.
 - **Construct Beastmaster Archetype** - obsolete, [[Ashur Holdok]] eventually embraced having his second companion as a Construct Familiar instead of two mutually exclusive companions.
