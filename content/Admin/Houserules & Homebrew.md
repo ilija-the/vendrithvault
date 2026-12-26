@@ -94,11 +94,11 @@ These are Houserules that are active in multiple, if not all, campaigns.
 - **Resonance.** 
   Only be able to activate a certain number of consumables/magic items per day.
 - **Battlezoo Monster Carving & Crafting.**
-	- **Levelling Items.** Intended for use with Monster Carving and Crafting. Instead of using runes, you can enhance your weapons, armour and even item bonus items continuously across all levels. The benefits include those of base progression runes, but also increased material statistics if relevant (such as with Weapon and Armour Maintenance).
-- **Reworked Materials.**
-  I don't love the materials in the base game.
-- **Weapon and Armour Maintenance.**
-  Weapons may take damage when you critfail to attack with them, and armour may take damage when you are critically hit or critically fail a relevant damaging saving throw.
+	- **Levelling Items.** Intended for use with Monster Carving and Crafting. Instead of using runes, you can enhance your weapons, armour and even item bonus items continuously across all levels. The benefits include those of base progression runes, but also increased material statistics if relevant (such as with Weapon and Armour Maintenance). If the gear has abilities, DCs and damage may also scale. If the gear is an artifact, you may need to level it to gain further powers.
+	- **Reworked Materials.**
+	  I don't love the materials in the base game.
+	- **Weapon and Armour Maintenance.**
+	  Weapons may take damage when you critfail to attack with them, and armour may take damage when you are critically hit or critically fail a relevant damaging saving throw.
 - **Raid Zones.**
   Act like a dungeon you need to repeatedly visit, increasing in intensity. Typically has four or three raids that follow the koshentenko method - introduce concepts, advance in intensity, add a twist, resolve all in a grand finale.
 - **Auction Houses**.
