@@ -90,14 +90,17 @@ These are Houserules that are active in multiple, if not all, campaigns.
 - **Mooks.** 
   From Adventures+. Weaker creatures that are easily dispatchable, but often come in a multiple of 4 compared to their normal counterparts. There can be Mook Nexuses on the map, which continuously spawns mooks over time if not destroyed.
 - **Multi-Turn Boss Monsters.** 
-  From Adventurers+. Strong mini-bosses and bosses work in such a way they're given multiple turns in a round. They also have teleg
+  From Adventurers+. Strong mini-bosses and bosses work in such a way they're given multiple turns in a round. They also have special telegraphed abilities, and downfalls as a type of special weakness that hinders the boss if the conditions are fulfilled.
 - **Resonance.** 
   Only be able to activate a certain number of consumables/magic items per day.
 - **Levelling Items.**
 - **Battlezoo Monster Carving & Crafting.**
 - **Reworked Materials.**
+  I don't love the materials in the base game.
 - **Weapon and Armour Maintenance.**
+  Weapons may take damage when you critfail to attack with them, and armour may take damage when you are critically hit or critically fail a relevant damaging saving throw.
 - **Raid Zones.**
+  Act like a dungeon you need to repeatedly visit, increasing in intensity. Typically follows a modified koshentenko method -  
 - **Auction Houses**.
 - **Rune-Presses**.
 - **Alchemical Cocktails**. 
