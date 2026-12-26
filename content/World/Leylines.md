@@ -1,6 +1,8 @@
 ---
 tags:
   - magic
+  - secrets
+  - cosmos
 aliases:
   - Ley Lines
   - ley lines
@@ -18,6 +20,11 @@ Since the [[The Great Silence|Great Silence]], some [[Crusader Sects]] following
 
 In more recent history, many researchers claim the Leylines have behaved eratically, shifted courses, and sometimes even appeared and disappeared. This has been dubbed the [[Leyline Problem]].
 
-During his time researching leylines in [[Horiza|Horiza]], [[Magnus Strike]] was on multiple occasions attacked by a set of [[Leyline Creatures]] after attempting to tap into the local leylines of [[Friedport]]. He would also uncover a leyline map of Friedport in a ruin on the island of [[Bigthraun]], presumably left behind by [[Horizan Precursors]]. During the culmination of the [[Landcrab Rebellion]] it is believed these leylines were used to empower the large swathes of golems unleashed on the city of [[Friedport]], as well as on the barrier put around the city to contain said threat by the [[Magus in the High Tower]].
-
 While leylines are not largely present in [[Vilhun]] lore, there appears to be a large quantity of divine leyline roots stemming from the central [[Isle of Flod|Flod]] mountain, where the [[One & Only]] and her [[Hun Lords]] [[Shrines|shrines]] reside.
+
+---
+
+ >[!important] Secrets ahead!
+> While anyone is free to read what's ahead, everything else in this article is privileged knowledge only known to a few specific people in the world of Vendrith. Take particular caution to not assume your character knows these things, or avoid it entirely if you're worried about keeping your own and your characters' knowledge separate!
+
+During his time researching ley-lines in [[Horiza|Horiza]], [[Magnus Strike]] was on multiple occasions attacked by a set of [[Leyline Creatures|creatures of light]] after attempting to tap into the local ones in [[Friedport]]. He would also uncover a leyline map of Friedport in a ruin on the island of [[Bigthraun]], presumably left behind by [[Horizan Precursors]]. During the culmination of the [[Landcrab Rebellion]] it is believed these leylines were used to empower the large swathes of golems unleashed on the city of [[Friedport]], as well as on the barrier put around the city to contain said threat by the [[Magus in the High Tower]].
