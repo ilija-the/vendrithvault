@@ -113,12 +113,14 @@ In need of finishing, testing and/or a rework.
 	2 Hero Points to either stabilise or gain 1 HP when you would gain Dying.
 	3 Hero Points to get a clue. Can be paid collectively.
 
+	Hero Point Card Decks also exist, or can be made.
+
 	Heroic Hero Point uses:
 	- 1 Hero Point to re-roll, as usual.
 	- 2 Hero Points to ==get a 10+attribute+proficiency bonus result on a check?==
 	- 3 Hero Points to ==turn a critical failure or failure into a success, or a success into a critical success?==
-	- All your Hero Points to stabilise or gain 1 HP when you would gain Dying. You gain 1 Wounded.
-	- Hero Points equal to the amount of players to get a clue or force progression somehow. Can (and perhaps must) be paid collectively.
+	- All your Hero Points to stabilise or gain 1 HP when you would gain Dying. You gain 1 Wounded. ==If you chose to gain 1 HP and the injury system is in play, take an injury?==
+	- Hero Points equal to the amount of players to get a clue or force progression somehow, up to GM's discretion. Can take many forms, including effectively taking the effects of divination like augury or even scrying. Can, and likely must, be paid collectively.
 
 	Antiheroic Hero Point uses (you must be targeting the enemy in some way, or aiding a PC doing so):
 	- 1 Hero Point to force a target of your DC to re-roll, after you know its result.
