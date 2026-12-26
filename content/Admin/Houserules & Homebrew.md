@@ -262,7 +262,7 @@ Mainly Skill Feats, a number of which could do with some loving to actually be u
 - **Old Sea Dog's Corset**. Once a day reduces your wounded by 1 and gives a +2 to your first recovery check, but only works on the salty seas.
 - **Shroud of Humanitarianism**. Used to shield fallen soldiers until they can receive assistance.
 - **Dainty Umbrella**. A magic item often carried by Leshys, they are made of bamboo and can slow one's fall.
-- **Creaux**. Flowers, normally pink and only a mild fragrance. Rarely found in a golden form, which is valuable as a treasure ==like 20gp==. Also as rarely found in a yellow-greenish form, which can be turned into the poison called Creauxine.
+- **Creaux**. Flowers, normally pink and only a mild fragrance. Rarely found in a golden form, which is valuable as a treasure ==somewhere 20-50gp?==. Also as rarely found in a yellow-greenish form, which can be turned into the poison called Creauxine. The inexperienced eye can't tell these two apart. Touching the Creauxine flower can cause a weakened version of the Creauxine Poison affliction, with a DC 18 Fortitude save instead and a highest stage of 2.
 	- **Creauxine** (Lvl 7) (55gp). 
 	  (Rare) (Contact) (Poison). 
 	  DC 23 Fortitude save. 
@@ -270,8 +270,8 @@ Mainly Skill Feats, a number of which could do with some loving to actually be u
 	  Stage 2) As stage 1. Your face begins turning green, and you feel a pressure building. Gain Stupefied 1 and Sickened 1 (1 minute). 
 	  Stage 3) One of your eyes pop out, or both if you were poisoned by a second dose. Gain Stunned 3 and Blinded. The Blinded condition is permanent if both eyes pop out. You can pop one back in with a Medicine check after being cured of the poison (1 round). 
 	  Stage 4) Blinded, and fall unconscious and can't wake up (1 minute). 
-	  Stage 5) Blinded and asleep, take 4d8 poison damage (1 hour). 
-	  Stage 6) Blindsleep, take 8d8 poison damage (10 minutes).
+	  Stage 5) Asleep, take 4d8 poison damage (1 hour). 
+	  Stage 6) Asleep, take 8d8 poison damage (10 minutes).
 - **Van and Foggle**. 
 	In adventures where Stamina (see [[Houserules & Homebrew]]) plays a role, these serve as easy ways to regain stamina points. 
 	Vanberries restore 1 per berry but give you a -1 circumstance penalty to actions that require precise hand movements for 1 hour. Vanberry juice regains 5 stamina. Enchanted vanberries remove the penalty and recover 2 per berry. 
