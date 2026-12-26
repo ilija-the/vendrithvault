@@ -63,8 +63,9 @@ These are Houserules that are active in multiple, if not all, campaigns.
 	3 Hero Points to ==downgrade an enemy's tier of success on a roll.==
 - **Crucible of Fate**. Borrowing from High Rollers Altheya but applied to our context. Villain points also exist, and the GM starts with one. When the GM uses a villain point, one of the PCs (the most relevant 'victim' if possible) gets a Hero Point. When a PC uses a Hero Point ==in the antihero version?==, the GM receives a villain point. ==Alternatively there may be a dice-based system to see how many each starts a session with, like in Altheya.==
 	Possible Villain Point uses?:
-	Add a complication to a scene or the outcome of a roll, even if a success.
-	Keep an enemy alive at 1 HP when they would go down.
+	Keep an enemy alive at 1 HP when they would go down. They fall if they survive until the end of their next turn but don't 
+	Replace a fallen enemy by adding another (PL-1 or less) enemy to the combat.
+	Add a complication to a scene or the outcome of a roll, even if a success. 
 - **XP Modifications**. A hodgepodge. It is commonly made easier to level past level 1 and 2, such as by reducing the threshold to 800xp or by giving some passive XP per session. Some campaigns double the XP from non-combat objectives being fulfilled (minor becomes 20xp, medium becomes 60xp and major becomes 160xp). Alternatively, the scale can be 30xp for minor, 60xp for medium, and 120xp for major. Minor objectives may also give out a Hero Point, medium gives out two, and major gives out three.
 - **Soften Blow.** If you hit a would-be lethal attack, you can use a Reaction to retroactively make it nonlethal (with the attack penalty). Spell attack rolls can also be made nonlethal with no feat required, though with the -2 circumstance penalty as for normal weapon attacks.
 - **Downed but not Out.** When you gain the Dying condition you may remain nominally conscious for roleplay (unless specifically knocked out by the enemy). You still gain all other drawbacks of the Dying and Unconscious conditions, and can't act (your mind too cloudy to even Recall Knowledge). If you would die, you may get some last words in.
