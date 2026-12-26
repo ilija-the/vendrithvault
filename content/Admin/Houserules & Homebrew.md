@@ -100,9 +100,11 @@ These are Houserules that are active in multiple, if not all, campaigns.
 - **Weapon and Armour Maintenance.**
   Weapons may take damage when you critfail to attack with them, and armour may take damage when you are critically hit or critically fail a relevant damaging saving throw.
 - **Raid Zones.**
-  Act like a dungeon you need to repeatedly visit, increasing in intensity. Typically follows a modified koshentenko method -  
+  Act like a dungeon you need to repeatedly visit, increasing in intensity. Typically has four or three raids that follow the koshentenko method - introduce concepts, advance in intensity, add a twist, resolve all in a grand finale.
 - **Auction Houses**.
+  A place to sell magic items but also be able to buy them back if need be. Was intended for multiple simultaneous campaigns, allowing one party to buy magic items pawned off by another party. 
 - **Rune-Presses**.
+  A worldbuilding thing where 
 - **Alchemical Cocktails**. 
   Gain access to the benefits of an alchemical item, cheaper and gained from staying at an inn, but can only be used the following day.
 > The cocktails from the Merry Clove are special mutagen-like cocktails that are enjoyed at the bar but don't take effect immediately, for which you're then given a bottlecap to remember the aroma by. Drawing and activating the bottlecap works exactly as using a potion does normally, except you need to be able to smell and you aren't prevented from using it by Sickened.
