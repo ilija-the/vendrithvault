@@ -93,8 +93,8 @@ These are Houserules that are active in multiple, if not all, campaigns.
   From Adventurers+. Strong mini-bosses and bosses work in such a way they're given multiple turns in a round. They also have special telegraphed abilities, and downfalls as a type of special weakness that hinders the boss if the conditions are fulfilled.
 - **Resonance.** 
   Only be able to activate a certain number of consumables/magic items per day.
-- **Levelling Items.**
 - **Battlezoo Monster Carving & Crafting.**
+	- **Levelling Items.** Intended for use with Monster Carving and Crafting. Instead of using runes, you can enhance your weapons, armour and even item bonus items continuously across all levels. The benefits include those of base progression runes, but also increased material statistics if relevant (such as with Weapon and Armour Maintenance).
 - **Reworked Materials.**
   I don't love the materials in the base game.
 - **Weapon and Armour Maintenance.**
@@ -104,12 +104,14 @@ These are Houserules that are active in multiple, if not all, campaigns.
 - **Auction Houses**.
   A place to sell magic items but also be able to buy them back if need be. Was intended for multiple simultaneous campaigns, allowing one party to buy magic items pawned off by another party. 
 - **Rune-Presses**.
-  A worldbuilding thing where 
+  A worldbuilding thing where weapon and armour runes are instead pressed into their respective object by a huge mechanical press, found around [[Horiza]].
 - **Alchemical Cocktails**. 
   Gain access to the benefits of an alchemical item, cheaper and gained from staying at an inn, but can only be used the following day.
 > The cocktails from the Merry Clove are special mutagen-like cocktails that are enjoyed at the bar but don't take effect immediately, for which you're then given a bottlecap to remember the aroma by. Drawing and activating the bottlecap works exactly as using a potion does normally, except you need to be able to smell and you aren't prevented from using it by Sickened.
-- **Sieges.**
-- **Bases.**
+- **Sieges.** 
+  ==A whole ass system, from that one book uhhh==
+- **Bases.** 
+  ==Also from that one book==
 
 ## Houserules in Progress
 In need of finishing, testing and/or a rework.
