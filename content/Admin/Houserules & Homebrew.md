@@ -6,6 +6,7 @@ aliases:
   - Houserules
 ---
 [[index|Click here to return to the index.]]
+
 > [!note]
 Note: We use the term homebrew to refer to 'content' such as player options, and houserules to refer to changes to rules.
 
