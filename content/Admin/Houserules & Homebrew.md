@@ -57,10 +57,10 @@ These are Houserules that are active in multiple, if not all, campaigns.
 	All your Hero Points to stabilise or gain 1 HP when you would gain Dying.
 	Hero Points equal to the amount of players to get a clue or force progression somehow. Can (and perhaps must) be paid collectively.
 
-	Possible Hero Point uses but Antihero Mode:
+	Possible Hero Point uses but Antihero Mode (you must be targeting the enemy in some way, or aiding the PC doing so):
 	1 Hero Point to force a target of your DC to re-roll, after you know its result.
 	2 Hero Points to ==force an enemy's roll to be an 8+proficiency bonus, called out before they roll (or at least before you know the roll, if hidden behind GM screen).==
-	3 Hero Points to 
+	3 Hero Points to ==downgrade an enemy's tier of success on a roll.==
 - **Crucible of Fate**. Borrowing from High Rollers Altheya but applied to our context. Villain points also exist, and the GM starts with one. When the GM uses a villain point, one of the PCs (the most relevant 'victim' if possible) gets a Hero Point. When a PC uses a Hero Point ==in the antihero version?==, the GM receives a villain point. 
 - **XP Modifications**. A hodgepodge. It is commonly made easier to level past level 1 and 2, such as by reducing the threshold to 800xp or by giving some passive XP per session. Some campaigns double the XP from non-combat objectives being fulfilled (minor becomes 20xp, medium becomes 60xp and major becomes 160xp). Alternatively, the scale can be 30xp for minor, 60xp for medium, and 120xp for major. Minor objectives may also give out a Hero Point, medium gives out two, and major gives out three.
 - **Soften Blow.** If you hit a would-be lethal attack, you can use a Reaction to retroactively make it nonlethal (with the attack penalty). Spell attack rolls can also be made nonlethal with no feat required, though with the -2 circumstance penalty as for normal weapon attacks.
