@@ -117,12 +117,12 @@ In need of finishing, testing and/or a rework.
 	- 1 Hero Point to re-roll, as usual.
 	- 2 Hero Points to ==get a 10+attribute+proficiency bonus result on a check?==
 	- 3 Hero Points to ==turn a critical failure or failure into a success, or a success into a critical success?==
-	- All your Hero Points to stabilise or gain 1 HP when you would gain Dying.
+	- All your Hero Points to stabilise or gain 1 HP when you would gain Dying. You gain 1 Wounded.
 	- Hero Points equal to the amount of players to get a clue or force progression somehow. Can (and perhaps must) be paid collectively.
 
 	Possible Hero Point uses but Antihero Mode (you must be targeting the enemy in some way, or aiding the PC doing so):
 	- 1 Hero Point to force a target of your DC to re-roll, after you know its result.
-	- 2 Hero Points to ==force an enemy's roll to be an 8+proficiency bonus, called out before they roll (or at least before you know the roll, if hidden behind GM screen).==
+	- 2 Hero Points to ==force an enemy's roll to be an 8+proficiency bonus.==
 	- 3 Hero Points to ==downgrade an enemy's tier of success on a roll.==
 - **Crucible of Fate**. 
   Borrowing from High Rollers Altheya but applied to our context. Villain points also exist, and the GM starts with one. When the GM uses a villain point, one of the PCs (the most relevant 'victim' if possible) gets a Hero Point. When a PC uses a Hero Point ==in the antihero version?==, the GM receives a villain point. ==Alternatively there may be a dice-based system to see how many each starts a session with, like in Altheya.==
@@ -130,6 +130,7 @@ In need of finishing, testing and/or a rework.
 	- Replace a fallen enemy by adding another (PL-1 or less) enemy to the combat.
 	- Add a complication to a scene or the outcome of a roll, even if a success. 
 	- Give an enemy a swan song when they would go down. They move in the initiative to before the currently active creature, and stay alive and conscious despite being at 0 HP until the end of their next turn.
+- **Injuries Agan**
 - **Riskier Firearms.** 
   Firearms may be made more of a gamble to use, to increase their potential threat level and relevance as a major plot-point of the setting. They gain the Risky trait.
   [Risky] Gain an *additional damage die* as a baseline (this doesn't increase the amount you gain from striking runes, which still only add 1 extra per tier). If it has *Kickback*, it deals 2 additional damage instead of 1. If it has *Deadly* or *Fatal*, each adds 1 more damage die than usual on a critical hit. If it has *Scatter*, the damage dealt is 1 point plus 1 for every damage die. If it has *Backstabber*, its precision damage is increase by 1. As a trade-off, the weapon can always [misfire ](https://2e.aonprd.com/Rules.aspx?ID=1649), which you have to roll a DC 5 flat check for on a Critical Failure. If you have a Redpowder Weapon or a stolen Titan-Worshipper's firearm as a non-worshipper, you have to roll on a failure as well.
