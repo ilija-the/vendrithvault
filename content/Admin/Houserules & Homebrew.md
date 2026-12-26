@@ -44,28 +44,6 @@ These are Houserules that are active in multiple, if not all, campaigns.
 - **Hero Point sources**. Hero Points can be gained from a variety of sources like fulfilling in-game objectives, but we usually add some more consistent "meta" sources as well. In the Landcrab Plot, this was spelled out as:
 	You start each session with 1 hero point. One player gains 1 for doing the recap. One player gains 1 from the "heroic star". One player gains 1 at break-time, choose between yourselves during the break. More can be earned through play when you complete medium and long-term objectives, and other types of play worthy of reward.
 - **Hero Point Aid**. Whilst Hero Points can't usually be shared between players, they can be given by a player who is using the Aid action on the recipient target, or is in some other way helping them (like is attempting the Battle Medicine or Stabilise actions on a dying PC). Hero Points given this way must be used immediately.
-- **Hero Point Uses**. Certain campaigns have offered new possibilities for using hero points, and modified the existing options.
-	Friedport Hero Point uses:
-	1 Hero Point to re-roll, as usual.
-	2 Hero Points to either stabilise or gain 1 HP when you would gain Dying.
-	3 Hero Points to get a clue. Can be paid collectively.
-
-	Possible Hero Point uses:
-	1 Hero Point to re-roll, as usual.
-	2 Hero Points to ==get a 10+attribute+proficiency bonus result on a check?==
-	3 Hero Points to ==turn a critical failure or failure into a success, or a success into a critical success?==
-	All your Hero Points to stabilise or gain 1 HP when you would gain Dying.
-	Hero Points equal to the amount of players to get a clue or force progression somehow. Can (and perhaps must) be paid collectively.
-
-	Possible Hero Point uses but Antihero Mode (you must be targeting the enemy in some way, or aiding the PC doing so):
-	1 Hero Point to force a target of your DC to re-roll, after you know its result.
-	2 Hero Points to ==force an enemy's roll to be an 8+proficiency bonus, called out before they roll (or at least before you know the roll, if hidden behind GM screen).==
-	3 Hero Points to ==downgrade an enemy's tier of success on a roll.==
-- **Crucible of Fate**. Borrowing from High Rollers Altheya but applied to our context. Villain points also exist, and the GM starts with one. When the GM uses a villain point, one of the PCs (the most relevant 'victim' if possible) gets a Hero Point. When a PC uses a Hero Point ==in the antihero version?==, the GM receives a villain point. ==Alternatively there may be a dice-based system to see how many each starts a session with, like in Altheya.==
-	Possible Villain Point uses?:
-	Replace a fallen enemy by adding another (PL-1 or less) enemy to the combat.
-	Add a complication to a scene or the outcome of a roll, even if a success. 
-	Give an enemy a swan song when they would go down. They move in the initiative to before the currently active creature, and stay alive and conscious despite being at 0 HP until the end of their next turn.
 - **XP Modifications**. A hodgepodge. It is commonly made easier to level past level 1 and 2, such as by reducing the threshold to 800xp or by giving some passive XP per session. Some campaigns double the XP from non-combat objectives being fulfilled (minor becomes 20xp, medium becomes 60xp and major becomes 160xp). Alternatively, the scale can be 30xp for minor, 60xp for medium, and 120xp for major. Minor objectives may also give out a Hero Point, medium gives out two, and major gives out three.
 - **Soften Blow.** If you hit a would-be lethal attack, you can use a Reaction to retroactively make it nonlethal (with the attack penalty). Spell attack rolls can also be made nonlethal with no feat required, though with the -2 circumstance penalty as for normal weapon attacks.
 - **Downed but not Out.** When you gain the Dying condition you may remain nominally conscious for roleplay (unless specifically knocked out by the enemy). You still gain all other drawbacks of the Dying and Unconscious conditions, and can't act (your mind too cloudy to even Recall Knowledge). If you would die, you may get some last words in.
@@ -96,8 +74,30 @@ These are Houserules that are active in multiple, if not all, campaigns.
 ## Houserules in Progress
 In need of finishing, testing and/or a rework.
 
+- **Hero Point Uses**. Certain campaigns have offered new possibilities for using hero points, and modified the existing options.
+	Friedport Hero Point uses:
+	1 Hero Point to re-roll, as usual.
+	2 Hero Points to either stabilise or gain 1 HP when you would gain Dying.
+	3 Hero Points to get a clue. Can be paid collectively.
+
+	Possible Hero Point uses:
+	- 1 Hero Point to re-roll, as usual.
+	- 2 Hero Points to ==get a 10+attribute+proficiency bonus result on a check?==
+	- 3 Hero Points to ==turn a critical failure or failure into a success, or a success into a critical success?==
+	- All your Hero Points to stabilise or gain 1 HP when you would gain Dying.
+	- Hero Points equal to the amount of players to get a clue or force progression somehow. Can (and perhaps must) be paid collectively.
+
+	Possible Hero Point uses but Antihero Mode (you must be targeting the enemy in some way, or aiding the PC doing so):
+	- 1 Hero Point to force a target of your DC to re-roll, after you know its result.
+	- 2 Hero Points to ==force an enemy's roll to be an 8+proficiency bonus, called out before they roll (or at least before you know the roll, if hidden behind GM screen).==
+	- 3 Hero Points to ==downgrade an enemy's tier of success on a roll.==
+- **Crucible of Fate**. Borrowing from High Rollers Altheya but applied to our context. Villain points also exist, and the GM starts with one. When the GM uses a villain point, one of the PCs (the most relevant 'victim' if possible) gets a Hero Point. When a PC uses a Hero Point ==in the antihero version?==, the GM receives a villain point. ==Alternatively there may be a dice-based system to see how many each starts a session with, like in Altheya.==
+	Possible Villain Point uses?:
+	- Replace a fallen enemy by adding another (PL-1 or less) enemy to the combat.
+	- Add a complication to a scene or the outcome of a roll, even if a success. 
+	- Give an enemy a swan song when they would go down. They move in the initiative to before the currently active creature, and stay alive and conscious despite being at 0 HP until the end of their next turn.
 - **Riskier Firearms.** Firearms may be made more of a gamble to use, to increase their potential threat level and relevance as a major plot-point of the setting. They gain the Risky trait.
-  [Risky] Gain an additional damage die as a baseline (this doesn't increase the amount you gain from striking runes, which still only add 1 extra per tier). If it has the Kickback trait, it deals 2 additional damage instead of 1. If it has the Deadly or Fatal trait, each adds 1 more damage die than usual on a critical hit. If it has Scatter, the damage dealt is 1 point plus 1 for every damage die. As a trade-off, the weapon can always [misfire ](https://2e.aonprd.com/Rules.aspx?ID=1649), which you have to roll a DC 5 flat check for on a Critical Failure. If you have a Redpowder Weapon or a stolen Titan-Worshipper's firearm as a non-worshipper, you have to roll on a failure as well.
+  [Risky] Gain an *additional damage die* as a baseline (this doesn't increase the amount you gain from striking runes, which still only add 1 extra per tier). If it has *Kickback*, it deals 2 additional damage instead of 1. If it has *Deadly* or *Fatal*, each adds 1 more damage die than usual on a critical hit. If it has *Scatter*, the damage dealt is 1 point plus 1 for every damage die. As a trade-off, the weapon can always [misfire ](https://2e.aonprd.com/Rules.aspx?ID=1649), which you have to roll a DC 5 flat check for on a Critical Failure. If you have a Redpowder Weapon or a stolen Titan-Worshipper's firearm as a non-worshipper, you have to roll on a failure as well.
 > A GM can also introduce a Risky firearm as just a special version of an item, instead of as a whole rule. This might be a way to play-test the rule.
 - **Rogues use Backstabber**. The existence of the [Backstabber](https://2e.aonprd.com/Traits.aspx?ID=544) trait has always been cool, but disappointing since Rogues and Investigators usually bypass it through their already existing precision damages. This rule would make Backstabber increase precision damage by 1 (or 2 when a +3 weapon) if applicable.
 - **Slow Healing**. Splits healing into 3 types - circumstance (medicine skill treatment), status (magic) and item (alchemical and consumable). When you get healed for one type, you gain it as a condition whose number of healing you note down. If you were to get healed for the same type again, you subtract the amount of healing from the source you already had, essentially only allowing you to "increase" the amount gained and not "add" to it. Whatever new source of healing you overrides your condition. This means you can only be healed so much from each type before you need downtime to start a fresh. 
