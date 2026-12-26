@@ -43,7 +43,7 @@ These are Houserules that are active in multiple, if not all, campaigns.
 	3 Hero Points can be spent for a hint that would drive the story forward. This can be paid collectively!
 - **Hero Point sources**. Hero Points can be gained from a variety of sources like fulfilling in-game objectives, but we usually add some more consistent "meta" sources as well. In the Landcrab Plot, this was spelled out as:
 	You start each session with 1 hero point. One player gains 1 for doing the recap. One player gains 1 from the "heroic star". One player gains 1 at break-time, choose between yourselves during the break. More can be earned through play when you complete medium and long-term objectives, and other types of play worthy of reward.
-- **Hero Point Aid**. Whilst Hero Points can't usually be 
+- **Hero Point Aid**. Whilst Hero Points can't usually be shared between players, they can be given by a player who is using the Aid action on the recipient target, or is in some other way helping them (like is attempting the Battle Medicine or Stabilise actions on a dying PC). Hero Points given this way must be used immediately.
 - **Hero Point Uses**. Certain campaigns have offered new possibilities for using hero points, and modified the existing options.
 	Friedport Hero Point uses:
 	1 Hero Point to re-roll, as usual.
@@ -52,8 +52,8 @@ These are Houserules that are active in multiple, if not all, campaigns.
 
 	Possible Hero Point uses:
 	1 Hero Point to re-roll, as usual.
-	2 Hero Points to 
-	3 Hero Points to 
+	2 Hero Points to ==get a 10+attribute+proficiency bonus result on a check?==
+	3 Hero Points to ==force a tier of success up==
 	All your Hero Points to stabilise or gain 1 HP when you would gain Dying.
 	Hero Points equal to the amount of players to get a clue or force progression somehow. Can (and perhaps must) be paid collectively.
 - **Soften Blow.** If you hit a would-be lethal attack, you can use a Reaction to retroactively make it nonlethal (with the attack penalty). Spell attack rolls can also be made nonlethal with no feat required, though with the -2 circumstance penalty as for normal weapon attacks.
