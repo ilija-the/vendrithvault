@@ -44,7 +44,8 @@ These are Houserules that are active in multiple, if not all, campaigns.
 - **Vendrith Booster Pack.** 
   A follow-up to the Basic Pack that campaigns which reach level 10+ may use. Gives a bonus level 10 Class Feat, and Level 11 General Feat. 
 > The Vendrith Booster Pack is likely the last bonus feats you get, 5 is already a lot! Campaigns may also choose to leave out one or both in case they want to give out Bonus Feats as rewards from plot points, and the GM thinks it may create too much combined with the packs.
-- **Archetype Trainers.** In certain campaigns Archetypes may all be made uncommon at minimum, and can only be accessed through a suitable mentor as an NPC - or party member, in the case of multiclass dedications. Alternatively, archetype trainers may be able to give out a Dedication as a bonus feat.
+- **Archetype Trainers.** 
+  In certain campaigns Archetypes may all be made uncommon at minimum, and can only be accessed through a suitable mentor as an NPC - or party member, in the case of multiclass dedications. Alternatively, archetype trainers may be able to give out a Dedication as a bonus feat.
 - **Natural Pack.** 
   Was available in Hunts of Vilhun. All ancestries gain access to the versatile human heritage and the natural ambition human feat in addition to their normal feats. Humans can choose one ancestry other than their own instead of gaining a heritage. They gain access to that ancestries’ feats 1st-level feats in addition to their own feats.
 - **Caster Level Incapacitation.*** 
@@ -85,12 +86,13 @@ These are Houserules that are active in multiple, if not all, campaigns.
   Potentially more of a clarification than a homebrew. So long as you meet the prerequisites in Crafting to Craft an item otherwise, you can use a Lore like "Glassmaking" to craft said item, gaining a reduction in the DC for it. Lores like "Blacksmithing," "Alchemy," "Magical Crafting," "Clockwork" are so broad and broadly useful it can only ever give a -2 DC. Specific Crafting Lores like the rest found in [Specialty Crafting](https://2e.aonprd.com/Feats.aspx?ID=5216) and similar are specific and niche enough they can give the full -5 DC. If only a component of the item being crafted makes use of the specific lore, the GM may give you half the DC reduction (5->2, 2->1).
 > This allows you to specialise your Crafter a bit more. Also stacks neatly with the Specialty Crafting feat itself.
 - **Hunlords and House Spirits.**
+  Was an idea for Vilhun at one point. When taking a deity for the purpose of options like Cleric and Champion in Vilhun, you really have to combine two things - a Hun Lord, and a House Guardian Spirit. These two choices together grant you all the options a Deity gives you access to. 
 - **Mooks.** 
-  Weaker creatures that are easily dispatchable, but often come in a multiple of 4 compared to their normal counterparts.
-- **Mook Nexuses.** 
-  Spawns mooks over time.
-- **Boss Monsters with multiple turns.** 
+  From Adventures+. Weaker creatures that are easily dispatchable, but often come in a multiple of 4 compared to their normal counterparts. There can be Mook Nexuses on the map, which continuously spawns mooks over time if not destroyed.
+- **Multi-Turn Boss Monsters.** 
+  From Adventurers+. Strong mini-bosses and bosses work in such a way they're given multiple turns in a round. They also have teleg
 - **Resonance.** 
+  Only be able to activate a certain number of consumables/magic items per day.
 - **Levelling Items.**
 - **Battlezoo Monster Carving & Crafting.**
 - **Reworked Materials.**
