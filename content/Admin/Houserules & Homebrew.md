@@ -262,6 +262,8 @@ Mainly Skill Feats, a number of which could do with some loving to actually be u
 - **Old Sea Dog's Corset**. Once a day reduces your wounded by 1 and gives a +2 to your first recovery check, but only works on the salty seas.
 - **Shroud of Humanitarianism**. Used to shield fallen soldiers until they can receive assistance.
 - **Dainty Umbrella**. A magic item often carried by Leshys, they are made of bamboo and can slow one's fall.
+- **Creaux**. Flowers, normally pink and only a mild fragrance. Rarely found in a golden form, which is valuable as a treasure ==like 20gp==. Also as rarely found in a yellow-greenish form, which can be turned into the poison called Creauxine.
+	- **Creauxine**. Level 7, 55gp, rare contact poison. DC 23 Fortitude save. Stage 1) -3 to perception checks and DCs (10 minutes), 
 - **Van and Foggle**. 
 	In adventures where Stamina (see [[Houserules & Homebrew]]) plays a role, these serve as easy ways to regain stamina points. 
 	Vanberries restore 1 per berry but give you a -1 circumstance penalty to actions that require precise hand movements for 1 hour. Vanberry juice regains 5 stamina. Enchanted vanberries remove the penalty and recover 2 per berry. 
