@@ -115,6 +115,8 @@ In need of finishing, testing and/or a rework.
 - **Currency Rebalance.** Basically I hate that only Gold Pieces matter, even at level 1. Also if adventurers can pay for a peasant's family for the rest of their lives with the leftover change of a consumable item they're buying, even at lower levels, the socio-economic inequality because so ridiculously stark that no adventurer can ever be considered a moral person. Unlikely to do anything with this though unless there is a particularly elegant way to do it without individually repricing the entire existing catalogue and future items to be released.
 > **Scalable Item DCs?** 
 - **Node Travel.**
+- **Travel Supplies**. Supplies represent food, water, animal feed and the basic equipment used to maintain your gear and vehicles whilst travelling. 1 Supply covers 1 person's food, water and a mount's feed per day (you don't save anything by having no animal to feed). You can also use 1 Supply to allow yourself a Repair action, or a Craft action if the item is appropriately sim
+- **Living Costs**. Living should have costs, but living costlier should actually open up more possibilities. Make a middle option, then cheaper lifestyles that subtract options and debuff, and more expensive lifestyles that add options and buff.
 - **Base Upgrades.** Potentially mergable with the ones from that other book.
 ![[Pasted image 20260830145729.png]]
 ![[Pasted image 20260830145746.png]]![[Pasted image 20260830145759.png]]![[Pasted image 20260830145809.png]]
