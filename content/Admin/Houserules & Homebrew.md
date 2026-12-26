@@ -147,7 +147,7 @@ The homebrew 'content' we have made for Vendrith. Also includes a list of rename
 ### Subclasses and Archetypes
 - **Shrieking Frailty.** Hybrid study for the Magus, domain of [[Elianza]].
 - **Crusader Archetype.** Might be split into more specific crusader sects, but a general one might be good still. Grant access to Godpowder, Firearms crafting and maintenance, and a limited selection of firearm feats. Grant access to Cleric Spells from your deity through archetype spellcasting.
-- **Landcrab Archetype.** Breath holding, ignoring difficult terrain from shallow water, landcrab armor (rickety )
+- **Landcrab Archetype.** Breath holding, ignoring difficult terrain from shallow water, communing with beach animals, landcrab armor temp HP, net throwing, barrel throwing, hiding in barrels, climbing and balancing, blessings of the water mage (fire resist), one step two step.
 - **Good Doctor's Disciple Archetype.** From making a devil deal with the Good Doctor.
 - **Fat Tiger's Pet Archetype.** From being bound to serve the Fat Tiger's interests.
 - **Construct Beastmaster Archetype** - obsolete, [[Ashur Holdok]] eventually embraced having his second companion as a Construct Familiar instead of two mutually exclusive companions.
@@ -158,8 +158,10 @@ The homebrew 'content' we have made for Vendrith. Also includes a list of rename
 Mainly Skill Feats, a number of which could do with some loving to actually be useful in our (or any) campaigns.
 
 ### New Skill, Ancestry and other Class Feats
-- **Project Reality.** For Ashur Holdok's construct companion, allowed it to record its vision into a short film. Inventor-y replacement for Share Senses.
-- **Rushed Setup.** Prerequisite Master in Crafting, level 7 skill feat. You have learned to setup crafting jobs with ease. Your setup time for items is 1 day, or 4 hours with a formula (allowing you to do so during an adventuring day if you have access to your tools and materials). You can choose to increase the Craft DC by +5 to rush even faster, doing the setup in only 4 hours normally, or 2 hours with a formula. If you're Legendary in Crafting, you can increase the DC by +10 to do the setup in 2 hours normally, or 1 hour with the formula. 
+- **Project Reality.** 
+  For Ashur Holdok's construct companion, allowed it to record its vision into a short film (burned into a gemstone). Inventor-y replacement for Share Senses. Was used but is in an uncertain status of canon, I'm not sure I like this existing.
+- **Rushed Setup.** 
+  Prerequisite Master in Crafting, level 7 skill feat. You have learned to setup crafting jobs with ease. Your setup time for items is 1 day, or 4 hours with a formula (allowing you to do so during an adventuring day if you have access to your tools and materials). You can choose to increase the Craft DC by +5 to rush even faster, doing the setup in only 4 hours normally, or 2 hours with a formula. If you're Legendary in Crafting, you can increase the DC by +10 to do the setup in 2 hours normally, or 1 hour with the formula. 
   When you increase the Craft DC by rushing a permanent item, you have to succeed a DC 5 flat check (DC 10 for the legendary rush) or the item gains a quirk.
 - **Chocolatery.** Level 1, requires Crafting. Allows making facsimiles of other items out of chocolate, can be used to deceive others, whom have to roll against your Crafting DC instead of Deception.
 > The following two feats were used on a Mine-Laying version of an Alchemist. They require the Chemical Poliorcetica subclass from Alchemists+.
