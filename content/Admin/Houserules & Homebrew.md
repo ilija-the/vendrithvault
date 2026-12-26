@@ -115,7 +115,8 @@ In need of finishing, testing and/or a rework.
 - **Currency Rebalance.** Basically I hate that only Gold Pieces matter, even at level 1. Also if adventurers can pay for a peasant's family for the rest of their lives with the leftover change of a consumable item they're buying, even at lower levels, the socio-economic inequality because so ridiculously stark that no adventurer can ever be considered a moral person. Unlikely to do anything with this though unless there is a particularly elegant way to do it without individually repricing the entire existing catalogue and future items to be released.
 > **Scalable Item DCs?** 
 - **Node Travel.**
-- **Travel Supplies**. Supplies represent food, water, animal feed and the basic equipment used to maintain your gear and vehicles whilst travelling - and are used when travelling outside of settlements. 1 Supply covers 1 person's food, water and a mount's feed per day (you don't save anything by having no animal to feed). You can also use 1 Supply to grant yourself a type of level 0 Gear (up to , allow yourself a Repair activity, or allow yourself a downtime Craft activity if the ingredients would be appropriately common (GM's discretion). Mark the amount of supplies you had when you left settlement - when you run out of supplies, you get to roll some dice to determine whatever leftover scraps you have, which are un-abstracted into separate food, water and equipment. Each supply costs 1 GP.
+- **Travel Supplies**. Supplies represent food, water, animal feed and the basic equipment used to maintain your gear and vehicles whilst travelling - and are used when travelling outside of settlements. 1 Supply covers 1 person's food, water and a mount's feed per day (you don't save anything by having no animal to feed). You can also use 1 Supply to grant yourself a type of level 0 Gear (times up to the value of 1 GP), allow yourself a Repair activity, or allow yourself a downtime Craft activity if the ingredients would be appropriately common (GM's discretion). Mark the amount of supplies you had when you left settlement - when you run out of supplies, you get to roll some dice to determine whatever leftover scraps you have, which are un-abstracted into separate food, water and equipment. Each supply costs 1 GP.
+	Supplies may also be used for Healing in the Slow Healing system.
 - **Living Costs**. Living should have costs, but living costlier should actually open up more possibilities. Make a middle option, then cheaper lifestyles that subtract options and debuff, and more expensive lifestyles that add options and buff.
 - **Base Upgrades.** Potentially mergable with the ones from that other book.
 ![[Pasted image 20260830145729.png]]
@@ -181,10 +182,10 @@ Mainly Skill Feats, a number of which could do with some loving to actually be u
 	**Primordial Shepperd Pendant** ← Broken Tusk Pendant.
 	![[Pasted image 20260830145316.png]]
 	**Necklace of Miniature Swords** ← Necklace of Knives. Symbol of the Grand Scheme and his infinite armoury.
-- **Crusader Cult Cards**. Similar to cantrip cards, usually comes in packs of 6 and can cast Guidance or Evil Eye (the latter costs 2 cards, as you have to overlay two cards in a specific way to see the eye). The action cost for the latter is 2 and the DC is 17.
+- **Crusader Cult Cards**. Similar to cantrip cards, usually comes in packs of 6 and can cast Guidance or Evil Eye (the latter costs 2 cards, as you have to overlay two cards in a specific way to see the eye). The DC is 17.
 - **Old Sea Dog's Corset**. Once a day reduces your wounded by 1 and gives a +2 to your first recovery check, but only works on the salty seas.
 - **Shroud of Humanitarianism**. Used to shield fallen soldiers until they can receive assistance.
-- **Dainty Umbrella**. A magic item often carried by Leshys, they are made of bamboo and can slow ones fall.
+- **Dainty Umbrella**. A magic item often carried by Leshys, they are made of bamboo and can slow one's fall.
 - **Van and Foggle**. 
 	In adventures where Stamina (see [[Houserules & Homebrew]]) plays a role, these serve as easy ways to regain stamina points. 
 	Vanberries restore 1 per berry but give you a -1 circumstance penalty to actions that require precise hand movements for 1 hour. Vanberry juice regains 5 stamina. Enchanted vanberries remove the penalty and recover 2 per berry. 
