@@ -177,6 +177,7 @@ Mainly Skill Feats, a number of which could do with some loving to actually be u
   A creature adjacent to the bomb can spend an Interact action to attempt to put out the fuse. This normally requires a melee attack or survival check, against the Inventor's class DC + 4, but the GM can also rule another appropriate action or use of an item applies. On a critical failure, the bomb immediately explodes.
 
 ### Items
+- **Big Hand Cannon** <- Big Boom Gun. Just a rename.
 - **Sect Pistol** ← Clan Pistol. A pistol that shows allegiance to a specific [[Crusader Sects|Crusader Sect]], which is considered a great humiliation and disservice to your faith to lose.
 - Invested Holy Symbols:
 	**Sun Pendant** ← Sun Wheel.
