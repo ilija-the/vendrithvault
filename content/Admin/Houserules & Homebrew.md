@@ -56,7 +56,12 @@ These are Houserules that are active in multiple, if not all, campaigns.
 	3 Hero Points to ==turn a critical failure or failure into a success, or a success into a critical success?==
 	All your Hero Points to stabilise or gain 1 HP when you would gain Dying.
 	Hero Points equal to the amount of players to get a clue or force progression somehow. Can (and perhaps must) be paid collectively.
-- **Crucible of Fate**. Borrowing from High Rollers Altheya but applied to our context. Villain points also exist, and the GM starts with one. A  
+
+	Possible Hero Point uses but Antihero Mode:
+	1 Hero Point to force a target of your DC to re-roll, after you know its result.
+	2 Hero Points to ==force an enemy's roll to be an 8+proficiency bonus, called out before they roll (or at least before you know the roll, if hidden behind GM screen).==
+	3 Hero Points to 
+- **Crucible of Fate**. Borrowing from High Rollers Altheya but applied to our context. Villain points also exist, and the GM starts with one. When the GM uses a villain point, one of the PCs (the most relevant 'victim' if possible) gets a Hero Point. When a PC uses a Hero Point ==in the antihero version?==, the GM receives a villain point. 
 - **Soften Blow.** If you hit a would-be lethal attack, you can use a Reaction to retroactively make it nonlethal (with the attack penalty). Spell attack rolls can also be made nonlethal with no feat required, though with the -2 circumstance penalty as for normal weapon attacks.
 - **Downed but not Out.** When you gain the Dying condition you may remain nominally conscious for roleplay (unless specifically knocked out by the enemy). You still gain all other drawbacks of the Dying and Unconscious conditions, and can't act (your mind too cloudy to even Recall Knowledge). If you would die, you may get some last words in.
 - **Support Moves** - call in special support actions in boss fights from allies you've earned.
