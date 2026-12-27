@@ -74,7 +74,7 @@
 >[[Grokk]] born, in Philosophia.
 >
 >122Xs ADc
->A series of droughts hit parts of Mogxa, especially Guardian Mogxa. Gounleish is left in a vulnerable state.
+>A series of droughts hit parts of Mogxa, especially Guardian Mogxa. Gounleish is left in a vulnerable state as the agricultural villages surrounding it depopulate.
 > 
 >1231 ADc
 >[[Treyl D'Jzari]] born, in Philosophia.
@@ -97,6 +97,10 @@
 >
 >1237 ADc
 >[[Valentine Volmari]] steps out of the mist, in Ferweth (or not?).
+>%%
+>1239 ADc
+>A hostage crisis occurs on the shrine outside of Tuliziah.
+>%%
 >
 >1245 ADc
 >[[Gator Grippli]] (and possibly [[Schnappi]]) born, in Veducia.
@@ -153,7 +157,7 @@
 >Bande Aparte is almost killed after investigating [[General Architrave|Architrave]], disappears.
 >
 >1257 ADc
->Bande Aparte attempts a heist for the [[Vestitur]] in [[Kallea]], but fails. [[Auldwell Fareawel|Perckle d'Rits]], the supposed buyer, had betrayed Bande Aparte. Bande Aparte's temporary comrade [[Goldsheen]] is killed for it, but BA manages to flee alive.
+>Bande Aparte attempts a heist for the [[Vestitur]] in [[Kallea]], but fails. [[Auldwell Fareawel|Perckle d'Rits]], the supposed buyer, had betrayed Bande Aparte. Bande Aparte's ally [[Goldsheen]] is killed for it, but BA manages to flee alive.
 > 
 >1258 ADc
 >[[Boney]] born, in Galae.
