@@ -74,7 +74,7 @@
 >[[Grokk]] born, in Philosophia.
 >
 >122Xs ADc
->A series of f
+>A series of droughts hit parts of Mogxa, especially Guardian Mogxa. Gounleish is left in a vulnerable state.
 > 
 >1231 ADc
 >[[Treyl D'Jzari]] born, in Philosophia.
