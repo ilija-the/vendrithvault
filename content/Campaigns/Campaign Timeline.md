@@ -94,6 +94,10 @@
 >The Adventurer Crisis is concluded. The Sanitorium outwardly appeases adventurers, mercenaries and secret societies for the time being.
 >Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture by Chaucer%%.
 >The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
+>%%
+>1236 ADc
+>A slaughter occurs at an Orc caravan outside the southern edge of Tuliziah. The bodies are recovered by the remaining orcs later, whom decide to avoid Tuliziah like the plague. The site is considered haunted and left essentially as it is, besides grave-robbing types looting what's left behind.
+>%%
 >
 >1237 ADc
 >[[Valentine Volmari]] steps out of the mist, in Ferweth (or not?).
