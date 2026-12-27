@@ -39,7 +39,7 @@
 >The Battle of the [[Rainbow Bridge]] begins. A variety of great [[Adventurers|adventurers]] from all over the world arrive to partake.
 >The [[War Over Haeven]] concludes and the Age of the [[The Great Silence|Great Silence]] begins.
 >
->1294 ADc
+>1194 ADc
 >The [[Sanitorium]] is formed,  the last kobold emperor abdicates, and the Principalities of Mogxa is declared under the Round Table's rule.
 >The [[Sanitine Wars]] begin as the Sanitorium consolidates its grasp over the [[Mogxan Empire]] it has claimed.
 >
@@ -72,6 +72,9 @@
 > 
 >1228 ADc
 >[[Grokk]] born, in Philosophia.
+>
+>122Xs ADc
+>A series of f
 > 
 >1231 ADc
 >[[Treyl D'Jzari]] born, in Philosophia.
