@@ -98,6 +98,7 @@
 >The Adventurer Crisis is concluded. The Sanitorium outwardly appeases adventurers, mercenaries and secret societies for the time being.
 >Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture in an operation headed by Chaucer%%.
 >The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
+>%%Elves begin going missing.%%
 >%%
 >1236 ADc
 >A slaughter occurs at an Orc caravan outside the southern edge of Tuliziah. The bodies are recovered by the remaining orcs later, whom decide to avoid Tuliziah like the plague. The site is considered haunted and left essentially as it is, besides grave-robbing types looting what's left behind.
@@ -105,14 +106,16 @@
 >
 >1237 ADc
 >[[Valentine Volmari]] steps out of the mist, in Ferweth (or not?).
->%%
+>
 >1239 ADc
->A hostage crisis occurs on the shrine outside of Tuliziah. Graz Youg
->%%
+>%%A hostage crisis occurs on the shrine outside of Tuliziah. Graz Yougana resolves the incident, though not without a casualty.%%
+>
+>1244 ADc
+>%%Butch Veracidy arrives in Tuliziah.%%
 >
 >1245 ADc
 >[[Gator Grippli]] (and possibly [[Schnappi]]) born, in Veducia.
->%% Karvi's grandfather, Sir Massiri, a beloved Knight of the Round, dies. %%
+>%%Karvi's grandfather, Sir Massiri, a beloved Knight of the Round, dies at the hands of Bull.%%
 >[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulii]] (23), and [[Seppo Ilmaren]] (unknown).
 >
 >1246 ADc
