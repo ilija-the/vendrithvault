@@ -75,15 +75,18 @@
 >
 >122Xs ADc
 >A series of droughts hit parts of Mogxa, especially Guardian Mogxa. Gounleish is left in a vulnerable state as the agricultural villages surrounding it depopulate.
+>%%
+>122X/123X ADc
+>The prodigy Chaucer is taken in by Sanitationist Neu, whom is soon fed the idea for a brilliant plan to root out crusaders.%%
 > 
 >1231 ADc
 >[[Treyl D'Jzari]] born, in Philosophia.
->The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart.
->%%The prodigy Chaucer is taken in by Sanitationist Neu, whom is soon fed the idea for a brilliant plan to root out crusaders.%%
+>The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart.%%
+>Chaucer's plan is put into motion.%%
 >
 >1232 ADc
 >[[Nduwa]] born, in Nagonkor.
->A number of settlements, including Gounleish, is massacred and destroyed in the [[False Rebellion]]. 
+>A number of settlements, including Gounleish, is massacred and destroyed in the [[False Rebellion]]. A select few important rebellious adventurers are implicated and punished.
 >The nearby manor-village of Tuliziah takes in refugees and grows in Gounleish' place.
 >The [[House Cliffclaw|Cliffclaw Family]] head is publicly executed for planning a rebellion, his son imprisoned indefinitely, and one of his young grandsons taken into the care of the Sanitorium Estate. Rest of the family scatters to avoid further persecution.
 >The Sanitorium takes on a harder line against dissent behind the scenes. Their unofficial policy is "appease society (referring to secret societies), destroy the enemy."
@@ -93,7 +96,7 @@
 >[[Punk Weight]] born, in Philosophia.
 >[[Saint Karvi Massiri|Karvi Massiri]] born, outside of Singsong.
 >The Adventurer Crisis is concluded. The Sanitorium outwardly appeases adventurers, mercenaries and secret societies for the time being.
->Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture by Chaucer%%.
+>Famous clockwork inventor and architect of Philosophia disappears%%, narrowly escaping capture in an operation headed by Chaucer%%.
 >The Ferwethi Crusader Sect of Veridica is founded after a shipwrecking on the coast.
 >%%
 >1236 ADc
@@ -104,7 +107,7 @@
 >[[Valentine Volmari]] steps out of the mist, in Ferweth (or not?).
 >%%
 >1239 ADc
->A hostage crisis occurs on the shrine outside of Tuliziah.
+>A hostage crisis occurs on the shrine outside of Tuliziah. Graz Youg
 >%%
 >
 >1245 ADc
