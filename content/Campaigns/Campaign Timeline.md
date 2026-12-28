@@ -48,7 +48,7 @@
 >After much unease and agitation in the highly religious Canath, the [[Eternal Crusade]] is proclaimed in [[Kallea]]. The Crusaders begin to take form as a movement.
 >
 >1203 ADc
->[[Chatwood]] born.
+>[[Chatwood]] born, in Mogxa.
 >
 >1218 ADc
 >[[Mink Nimble|Mink]] born, in [[Galae]].
@@ -78,7 +78,8 @@
 > 
 >1231 ADc
 >[[Treyl D'Jzari]] born, in Philosophia.
->The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart. 
+>The [[Adventurer Crisis]] takes place, threatening to tear the Sanitorium apart.
+>%%The prodigy Chaucer is taken in by Sanitationist Neu, whom is soon fed the idea for a brilliant plan to root out crusaders.%%
 >
 >1232 ADc
 >[[Nduwa]] born, in Nagonkor.
