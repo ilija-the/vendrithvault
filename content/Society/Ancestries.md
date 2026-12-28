@@ -32,7 +32,7 @@ In this tradition, all goblinoids are believed to be direct descendants of the m
 | On hold / To be implemented           | [[Conrasu]], [[Strix]], [[Rabbitfolk]]³, [[Pnoll]]³, [[Anadi]], [[Nagaji]], [[Yroometji]]³, [[Nashi]]³, [[G'Mayun]]³                                                                    |
 | Not yet  / May not be implemented     | Azarketi, Centaur, Fetchling, Merfolk, Samsarans, Wayang, Dragonet, Ghoran, Goloma, Jotunborn, Sarangay, Shisk, Sprites, Surki, Yaoguai                                                 |
 | Unlikely to / Will not be implemented | Android                                                                                                                                                                                 |
-An overview of the ancestries of Vendrith and their aggregate rarities - specific regions will vary however. Also see [[Special Heritages]]. Homebrew from published non-paizo sources marked with "³".
+*An overview of the ancestries of Vendrith and their aggregate rarities - specific regions will vary however. Also see [[Special Heritages]]. Homebrew from published non-paizo sources marked with "³".*
 
 The origin of humans is somewhat unclear, though they are most commonly believed to be descendants of goblinoids that were imbued with [[Divine Magic|divine]] aesthetics. Some speculate the [[First Ascended]], the first leader of the [[Flock of Man]] and creator of [[Titans|Titanhood]], also created humanity - though there are no known reliable records of the peoples of this time and before it. Some humans claim their own supremacy due to this supposedly divine character of theirs.
 
