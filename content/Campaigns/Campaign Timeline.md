@@ -114,9 +114,10 @@
 >%%Butch Veracidy arrives in Tuliziah.%%
 >
 >1245 ADc
->[[Gator Grippli]] (and possibly [[Schnappi]]) born, in Veducia.
->%%Karvi's grandfather, Sir Massiri, a beloved Knight of the Round, dies at the hands of Bull.%%
+>%%A meeting is arranged by the Peacemakers, trying to make an ally out of the beloved and honourable knight Sir Massiri.
+>Sir Massiri dies at the hands of an enraged Bull.%%
 >[[TNT- A Tulizian Tale]] campaign, including [[Mink]] Nimble (27), [[Victory Cliffclaw]] (19), [[Lavender Dulii]] (23), and [[Seppo Ilmaren]] (unknown).
+>[[Gator Grippli]] (and possibly [[Schnappi]]) born, in Veducia.
 >
 >1246 ADc
 >[[Valeira]] born, in Philosophia.
