@@ -206,6 +206,7 @@ Creatures you bite must make a Fortitude saving throw against your Class or Spel
 
 ### Ancestry Feats 9
 #### Guardian's Growl (9)
+Reaction
 **Prerequisites** expert in [Intimidation](https://2e.aonprd.com/Skills.aspx?ID=7)  
 **Trigger** You successfully [Seek](https://2e.aonprd.com/Actions.aspx?ID=2301) a [hidden](https://2e.aonprd.com/Conditions.aspx?ID=79) or [undetected](https://2e.aonprd.com/Conditions.aspx?ID=96) creature.  
 You give a throaty growl to attempt to [Demoralize](https://2e.aonprd.com/Actions.aspx?ID=2395) a creature you just found. You don't take the –4 penalty for not sharing a language with the creature.
@@ -213,7 +214,7 @@ You give a throaty growl to attempt to [Demoralize](https://2e.aonprd.com/Actio
 
 #### Handy with your Mouth (9)
 %% Alternate name "What's in your Mouth!"%%
-You can as an action prepare an item that you carry in your mouth. You can safely Release the item into a free hand again as a free action, or if the item is a consumable, you can consume it yourself as a free action without needing to hold it in a hand first. While the action keeps the Manipulate trait, you automatically succeeds the flat check from being grappled when you use this version. As long as you an item in your mouth your speech is noticeably difficult to understand, and you are unable use jaws attacks, do auditory actions that require you to speak like Demoralise, and to cast Spells without the subtle trait.
+You can as an action prepare an item that you carry in your mouth. You can safely Release the item into a free hand again as a free action, or if the item is a consumable, you can consume it yourself as a free action without needing to hold it in a hand first. While the action keeps the Manipulate trait, you automatically succeeds the flat check from being grappled when you use this version. As long as you have an item in your mouth your speech is noticeably difficult to understand, and you are unable use jaws attacks, do auditory actions that require you to speak like Demoralise, and to cast Spells without the subtle trait.
 
 #### Greater Curse (9)
 **Prerequisites** Shoony's Curse.
@@ -241,7 +242,7 @@ Gain the bonus from Rabid Shoony also against all Poisons, and Poison resistance
 
 ### Ancestry Feats 13
 #### Return to Fog (13)
-You have an easier time navigating fog. Gain a +4 circumstance bonus to Survival checks to navigate fog. In addition, the flat check DCs for you to target a creature Hidden by fog is 8 instead of 11, and for a creature Concealed by fog it is 3 instead of 5.
+You have an easy time navigating fog. You gain a +5 circumstance bonus to Survival checks to navigate fog, and cannot critically fail such a check. In addition, the flat check DCs for you to target a creature Hidden by fog is 8 instead of 11, and for a creature Concealed by fog it is 3 instead of 5.
 
 #### Eccentric Attraction (13)
 **Prerequisites** Domesticated Shoony.
