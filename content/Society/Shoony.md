@@ -163,7 +163,7 @@ Something to do with the Domesticated Shoony's affect
 1 Action. Flourish. Stride once, and you can Interact to pick up an item at any point on the way. You gain a +5 circumstance bonus to your speed for this movement. If you have the Handy with your Mouth feat, you can pick the item up with your mouth.
 
 #### Invited by other Means (5)
-Gain half the Shoony's Curse circumstance bonus when breaking into a place you have been denied entry. This applies to Thievery Checks to Pick a Lock, Athletics checks to  Force Open, and other pot
+Gain half the Shoony's Curse circumstance bonus when breaking into a place you have been denied entry. This applies to Thievery Checks to Pick a Lock, Athletics checks to  Force Open, and other potentially relevant checks as per GM's discretion.
 
 #### Ambush Awareness (5)
 **Prerequisites** Watchdog Shoony
@@ -175,7 +175,7 @@ You damn those who reject your right to enter still. When rejected, choose one c
 
 #### Thrill of Adrenaline (5)
 **Prerequisites** Expert in Intimidation.
-The slight fear you instil in others by nature raises their heartrate in a way that feels exciting. You can add a +2 circumstance bonus to Make an Impression and Request against creatures you have successfully Coerced in the past, though the activities gain the Fear trait (which creatures may gain benefits against). Creatures remain susceptible to this indefinitely once you've Coerced them, though the GM may remove the possibility if they feel wronged by you in a serious way. 
+The slight fear you instil in others by nature raises their heartrate in a way that feels exciting. You can add a +2 circumstance bonus to Make an Impression and Request against creatures you have successfully Coerced in the past, though the activities gain the Fear trait (which creatures may gain benefits against). Creatures remain susceptible to this for a month once you've Coerced them, though the GM may remove the possibility if they feel wronged by you in a serious way. 
 
 #### Tough Tumbler (5)
 **Prerequisites** Scamper Underfoot.
