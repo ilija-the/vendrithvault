@@ -250,7 +250,7 @@ You have an easy time navigating fog. You gain a +5 circumstance bonus to Surviv
 
 #### Tug of War (13)
 **Prerequisites** Chompers.
-If you have a creature grappled with your Jaws, against them you gain a +1 circumstance bonus to maintain your grapple and a +2 circumstance bonus to Reposition. On success to reposition a creature you have grappled with your jaws you can move them 5 feet further, at the same time of which you may take a Step (as you pull them along).
+If you have a creature grappled with your Jaws, against them you gain a +1 circumstance bonus to maintain your grapple and a +2 circumstance bonus to Reposition. On success to reposition a creature you have grappled with your jaws you can move them 5 feet further, at the same time of which you may take a Step.
 
 #### Curse you All (13)
 **Prerequisites** To Deny a Shoony.
@@ -262,11 +262,11 @@ You can use the [Aid](https://2e.aonprd.com/Actions.aspx?ID=75) reaction to gr
 
 #### Phase Through (13)
 **Prerequisites** Ghostly Shoony.
-You can phase your telekinetic hands through walls - potentially allowing you Interact with items on the other side. When you want to do so, declare a portion of wall you're going through. The GM decides on a target for your spell which would be in the way, if there is one. Since you're doing this blind - if there is a target, you may need to make a Perception or Crafting check to identify what you are touching.
+You can phase your telekinetic hands through walls - potentially allowing you Interact with items on the other side. When you want to do so, declare a portion of wall you're going through in the hopes of picking up or interacting with an object on the other side. The GM decides on a target for your spell which would be in the way, if there is one. Since you're doing this blind - if there is a target, you may need to make a Perception or Crafting check to identify what you are touching.
 
 ### Ancestry Feats 17
 #### Strength of Eight Legions (17)
-You meditate for 24 hours in a one-time ceremony within a forest or cave; after your seclusion, your frame and limbs swell with warlike might to enact your vows. You permanently gain the effects of [_enlarge_](https://2e.aonprd.com/Spells.aspx?ID=1514), and your maximum Hit Points increase by your level. The ceremony transforms most of your gear to the appropriate size for your new body (though powerful items like artifacts or items strongly tied to their original size can’t transform, at the GM’s discretion).
+You meditate for 24 hours in a one-time ceremony within a church, catacomb or thick fog; after your seclusion, your frame and limbs swell with warlike might to enact your vows. You permanently gain the effects of [_enlarge_](https://2e.aonprd.com/Spells.aspx?ID=1514), and your maximum Hit Points increase by your level. The ceremony transforms most of your gear to the appropriate size for your new body (though powerful items like artifacts or items strongly tied to their original size can’t transform, at the GM’s discretion).
 
 #### The Cycle Continues (17)
 **Frequency** once per day  
@@ -279,4 +279,4 @@ Once per day, you can cast [_divine decree_](https://2e.aonprd.com/Spells.aspx?
 #### See You in Hell (17)
 **Frequency** once per day  
 **Trigger** You’re reduced to 0 Hit Points by a creature but not immediately killed.  
-A blast of spiritual energy lashes out from the depths of your soul, targeting the creature who attacked you. The creature takes spirit damage equal to the amount that reduced you to 0 Hit Points ([basic](https://2e.aonprd.com/Rules.aspx?ID=2297) Will save with a DC equal to your class DC or spell DC, whichever is higher).
+A blast of spiritual energy lashes out from the depths of your soul, targeting the creature who attacked you. The creature takes spirit damage equal to the amount that reduced you to 0 Hit Points ([basic](https://2e.aonprd.com/Rules.aspx?ID=2297) Will save with a DC equal to 2 + your class DC or spell DC, whichever is higher).
