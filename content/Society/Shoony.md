@@ -160,10 +160,10 @@ Something to do with the Domesticated Shoony's affect
 %%
 
 #### Fetch! (5)
-1 Action. Flourish. Stride once, and you can Interact to pick up an item at any point on the way. You gain a +10 circumstance bonus to your speed for this movement as long as you do Interact to pick up an item. If you have the Handy with your Mouth feat, you can pick the item up with your mouth.
+1 Action. Flourish. Stride once, and you can Interact to pick up an item at any point on the way. You gain a +5 circumstance bonus to your speed for this movement. If you have the Handy with your Mouth feat, you can pick the item up with your mouth.
 
 #### Invited by other Means (5)
-Gain half the Shoony's Curse circumstance bonus when breaking into a place you have been denied entry. Applies to Thievery Checks to Pick a Lock and and Athletics checks to  Force Open.
+Gain half the Shoony's Curse circumstance bonus when breaking into a place you have been denied entry. This applies to Thievery Checks to Pick a Lock, Athletics checks to  Force Open, and other pot
 
 #### Ambush Awareness (5)
 **Prerequisites** Watchdog Shoony
